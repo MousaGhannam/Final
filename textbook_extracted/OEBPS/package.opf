@@ -1,0 +1,238 @@
+<package xmlns="http://www.idpf.org/2007/opf" xmlns:a11y="http://www.idpf.org/2016/accessibility" xmlns:aid="http://ns.adobe.com/AdobeInDesign/4.0/" xmlns:aid5="http://ns.adobe.com/AdobeInDesign/5.0/" xmlns:bg="http://bookgenesis.com/ns" xmlns:container="urn:oasis:names:tc:opendocument:xmlns:container" xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties" xmlns:db="http://docbook.org/ns/docbook" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcmitype="http://purl.org/dc/dcmitype/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:epub="http://www.idpf.org/2007/ops" xmlns:html="http://www.w3.org/1999/xhtml" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:ncx="http://www.daisy.org/z3986/2005/ncx/" xmlns:pub="http://publishingxml.org/ns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" prefix="ibooks: http://vocabulary.itunes.apple.com/rdf/ibooks/vocabulary-extensions-1.0/" unique-identifier="pub-id" version="3.0" xml:lang="en-UK">
+<metadata>
+<dc:title id="title">Introduction to Healthcare Quality Management, Fourth Edition</dc:title>
+<dc:creator id="creator1">Patrice L. Spath;Kenneth A. DeVane;</dc:creator>
+<meta property="file-as" refines="#creator1">Spath, Patrice L.</meta>
+<meta property="role" refines="#creator1" scheme="marc:relators">aut</meta>
+<meta property="display-seq" refines="#creator1">1</meta>
+<dc:creator id="creator2">Kenneth A. Devane</dc:creator>
+<meta property="file-as" refines="#creator2">Devane, Kenneth A.</meta>
+<meta property="role" refines="#creator2" scheme="marc:relators">edit</meta>
+<meta property="display-seq" refines="#creator2">2</meta>
+<dc:publisher>Independent Publishers Group</dc:publisher>
+<dc:rights>Copyright © 2023 by the Foundation of the American College of Healthcare Executives</dc:rights>
+<dc:identifier id="pub-id">urn:isbn:9781640553620</dc:identifier>
+<meta property="identifier-type" refines="#pub-id" scheme="onix:codelist5">560</meta>
+<dc:source id="src-id">urn:isbn:9781640553637</dc:source>
+<meta property="identifier-type" refines="#src-id" scheme="onix:codelist5">560</meta>
+<dc:language>eng</dc:language> 
+<meta property="dcterms:modified">2022-08-13T00:00:00Z</meta>
+<dc:date>2022-08-13T00:00:00Z</dc:date>
+<meta property="dcterms:date">2022</meta>
+<meta property="rendition:orientation">auto</meta>
+<meta property="rendition:spread">auto</meta>
+<meta content="cover-image" name="cover"/>
+<meta property="schema:accessibilitySummary">This publication conforms to WCAG 2.0 Level AA and EPUB Accessibility 1.0 and includes mark-up, structure and structural semantics to ensure accessibility and compatibility with assistive technologies. Figures and tables are described with alt text and long descriptions.</meta>
+<meta property="schema:accessMode">textual</meta>
+<meta property="schema:accessMode">visual</meta>
+<meta property="schema:accessModeSufficient">textual,visual</meta>
+<meta property="schema:accessModeSufficient">textual</meta>
+<meta property="schema:accessibilityHazard">noFlashingHazard</meta>
+<meta property="schema:accessibilityHazard">noSoundHazard</meta>
+<meta property="schema:accessibilityHazard">noMotionSimulationHazard</meta>
+    <meta property="schema:certifiedBy">Accessibility Testers Group</meta>
+    <meta property="schema:certifierCredential">DAISY OK</meta>
+    <meta content="https://example.com/reports/a11y/pub.html" name="schema:certifierReport"/>
+<meta content="http://www.idpf.org/epub/a11y/accessibility-20170105.html#wcag-aa" name="dcterms:conformsTo"/>
+<meta property="schema:accessibilityAPI">ARIA</meta>
+<meta property="schema:accessibilityControl">fullKeyboardControl</meta>
+<meta property="schema:accessibilityControl">fullMouseControl</meta>
+<meta property="schema:accessibilityControl">fullTouchControl</meta>
+<meta property="schema:accessibilityFeature">alternativeText</meta>
+<meta property="schema:accessibilityFeature">annotations</meta>
+<meta property="schema:accessibilityFeature">bookmarks</meta>
+<meta property="schema:accessibilityFeature">captions</meta>
+<meta property="schema:accessibilityFeature">displayTransformability</meta>
+<meta property="schema:accessibilityFeature">highContrastDisplay</meta>
+<meta property="schema:accessibilityFeature">longDescription</meta>
+<meta property="schema:accessibilityFeature">printPageNumbers</meta>
+<meta property="schema:accessibilityFeature">readingOrder</meta>
+<meta property="schema:accessibilityFeature">structuralNavigation</meta>
+<meta property="schema:accessibilityFeature">tableOfContents</meta>
+<meta property="schema:accessibilityFeature">MathML</meta>
+<meta property="schema:accessibilityFeature">index</meta>
+</metadata>
+<manifest>
+<item href="nav.xhtml" id="nav" media-type="application/xhtml+xml" properties="nav"/>
+<item href="toc.ncx" id="toc" media-type="application/x-dtbncx+xml"/>
+<item href="xhtml/cover.xhtml" id="html-cover-page" media-type="application/xhtml+xml"/>
+<item href="xhtml/01_Series_page.xhtml" id="body002" media-type="application/xhtml+xml"/>
+<item href="xhtml/02_Title.xhtml" id="body003" media-type="application/xhtml+xml"/>
+<item href="xhtml/03_copyright.xhtml" id="body004" media-type="application/xhtml+xml"/>
+<item href="xhtml/04_Dedication.xhtml" id="body005" media-type="application/xhtml+xml"/>
+<item href="xhtml/05_Brief_content.xhtml" id="body006" media-type="application/xhtml+xml"/>
+<item href="xhtml/06_Detailed_content.xhtml" id="body007" media-type="application/xhtml+xml"/>
+<item href="xhtml/07_Foreword.xhtml" id="body008" media-type="application/xhtml+xml"/>
+<item href="xhtml/08_Preface.xhtml" id="body009" media-type="application/xhtml+xml"/>
+<item href="xhtml/09_chapter01.xhtml" id="body010" media-type="application/xhtml+xml"/>
+<item href="xhtml/10_chapter02.xhtml" id="body011" media-type="application/xhtml+xml"/>
+<item href="xhtml/11_chapter03.xhtml" id="body012" media-type="application/xhtml+xml"/>
+<item href="xhtml/12_chapter04.xhtml" id="body013" media-type="application/xhtml+xml"/>
+<item href="xhtml/13_chapter05.xhtml" id="body014" media-type="application/xhtml+xml"/>
+<item href="xhtml/14_chapter06.xhtml" id="body015" media-type="application/xhtml+xml"/>
+<item href="xhtml/15_chapter07.xhtml" id="body016" media-type="application/xhtml+xml"/>
+<item href="xhtml/16_chapter08.xhtml" id="body017" media-type="application/xhtml+xml"/>
+<item href="xhtml/17_chapter09.xhtml" id="body018" media-type="application/xhtml+xml"/>
+<item href="xhtml/18_chapter10.xhtml" id="body019" media-type="application/xhtml+xml"/>
+<item href="xhtml/19_chapter11.xhtml" id="body020" media-type="application/xhtml+xml"/>
+<item href="xhtml/20_chapter12.xhtml" id="body021" media-type="application/xhtml+xml"/>
+<item href="xhtml/21_chapter13.xhtml" id="body022" media-type="application/xhtml+xml"/>
+<item href="xhtml/22_glossary.xhtml" id="body023" media-type="application/xhtml+xml"/>
+<item href="xhtml/23_Index.xhtml" id="body024" media-type="application/xhtml+xml"/>
+<item href="xhtml/24_about_author.xhtml" id="body025" media-type="application/xhtml+xml"/>
+<item href="xhtml/bcover.xhtml" id="body026" media-type="application/xhtml+xml"/>
+<item href="styles/stylesheet.css" id="css" media-type="text/css"/>
+<item href="images/Cover.jpg" id="cover-image" media-type="image/jpeg" properties="cover-image"/>
+<item href="images/BackCover.jpg" id="image001" media-type="image/jpeg"/>
+<item href="images/arrow.jpg" id="image002" media-type="image/jpeg"/>
+<item href="images/diamond.jpg" id="image003" media-type="image/jpeg"/>
+<item href="images/exe.jpg" id="image004" media-type="image/jpeg"/>
+<item href="images/head.jpg" id="image005" media-type="image/jpeg"/>
+<item href="images/pg100_1.jpg" id="image006" media-type="image/jpeg"/>
+<item href="images/pg102_1.jpg" id="image007" media-type="image/jpeg"/>
+<item href="images/pg106_1.jpg" id="image008" media-type="image/jpeg"/>
+<item href="images/pg109_1.jpg" id="image009" media-type="image/jpeg"/>
+<item href="images/pg109_2.jpg" id="image010" media-type="image/jpeg"/>
+<item href="images/pg110_1.jpg" id="image011" media-type="image/jpeg"/>
+<item href="images/pg111_1.jpg" id="image012" media-type="image/jpeg"/>
+<item href="images/pg111_2.jpg" id="image013" media-type="image/jpeg"/>
+<item href="images/pg112_1.jpg" id="image014" media-type="image/jpeg"/>
+<item href="images/pg123_1.jpg" id="image015" media-type="image/jpeg"/>
+<item href="images/pg128_1.jpg" id="image016" media-type="image/jpeg"/>
+<item href="images/pg129_1.jpg" id="image017" media-type="image/jpeg"/>
+<item href="images/pg130_1.jpg" id="image018" media-type="image/jpeg"/>
+<item href="images/pg135_1.jpg" id="image019" media-type="image/jpeg"/>
+<item href="images/pg136_1.jpg" id="image020" media-type="image/jpeg"/>
+<item href="images/pg138_1.jpg" id="image021" media-type="image/jpeg"/>
+<item href="images/pg149_1.jpg" id="image022" media-type="image/jpeg"/>
+<item href="images/pg153_1.jpg" id="image023" media-type="image/jpeg"/>
+<item href="images/pg154_1.jpg" id="image024" media-type="image/jpeg"/>
+<item href="images/pg154_2.jpg" id="image025" media-type="image/jpeg"/>
+<item href="images/pg155_1.jpg" id="image026" media-type="image/jpeg"/>
+<item href="images/pg156_1.jpg" id="image027" media-type="image/jpeg"/>
+<item href="images/pg157_1.jpg" id="image028" media-type="image/jpeg"/>
+<item href="images/pg158_1.jpg" id="image029" media-type="image/jpeg"/>
+<item href="images/pg160_1.jpg" id="image030" media-type="image/jpeg"/>
+<item href="images/pg161_1.jpg" id="image031" media-type="image/jpeg"/>
+<item href="images/pg162_1.jpg" id="image032" media-type="image/jpeg"/>
+<item href="images/pg163_1.jpg" id="image033" media-type="image/jpeg"/>
+<item href="images/pg166_1.jpg" id="image034" media-type="image/jpeg"/>
+<item href="images/pg168_1.jpg" id="image035" media-type="image/jpeg"/>
+<item href="images/pg168_2.jpg" id="image036" media-type="image/jpeg"/>
+<item href="images/pg170_1.jpg" id="image037" media-type="image/jpeg"/>
+<item href="images/pg172_1.jpg" id="image038" media-type="image/jpeg"/>
+<item href="images/pg174_1.jpg" id="image039" media-type="image/jpeg"/>
+<item href="images/pg175_1.jpg" id="image040" media-type="image/jpeg"/>
+<item href="images/pg182_1.jpg" id="image041" media-type="image/jpeg"/>
+<item href="images/pg184_1.jpg" id="image042" media-type="image/jpeg"/>
+<item href="images/pg187_1.jpg" id="image043" media-type="image/jpeg"/>
+<item href="images/pg18_1.jpg" id="image044" media-type="image/jpeg"/>
+<item href="images/pg190_1.jpg" id="image045" media-type="image/jpeg"/>
+<item href="images/pg193_1.jpg" id="image046" media-type="image/jpeg"/>
+<item href="images/pg201_1.jpg" id="image047" media-type="image/jpeg"/>
+<item href="images/pg202_1.jpg" id="image048" media-type="image/jpeg"/>
+<item href="images/pg203_1.jpg" id="image049" media-type="image/jpeg"/>
+<item href="images/pg204_1.jpg" id="image050" media-type="image/jpeg"/>
+<item href="images/pg206_1.jpg" id="image051" media-type="image/jpeg"/>
+<item href="images/pg208_1.jpg" id="image052" media-type="image/jpeg"/>
+<item href="images/pg210_1.jpg" id="image053" media-type="image/jpeg"/>
+<item href="images/pg212_1.jpg" id="image054" media-type="image/jpeg"/>
+<item href="images/pg212_2.jpg" id="image055" media-type="image/jpeg"/>
+<item href="images/pg215_1.jpg" id="image056" media-type="image/jpeg"/>
+<item href="images/pg216_1.jpg" id="image057" media-type="image/jpeg"/>
+<item href="images/pg220_1.jpg" id="image058" media-type="image/jpeg"/>
+<item href="images/pg224_1.jpg" id="image059" media-type="image/jpeg"/>
+<item href="images/pg233_1.jpg" id="image060" media-type="image/jpeg"/>
+<item href="images/pg235_1.jpg" id="image061" media-type="image/jpeg"/>
+<item href="images/pg236_1.jpg" id="image062" media-type="image/jpeg"/>
+<item href="images/pg241_1.jpg" id="image063" media-type="image/jpeg"/>
+<item href="images/pg243_1.jpg" id="image064" media-type="image/jpeg"/>
+<item href="images/pg246_1.jpg" id="image065" media-type="image/jpeg"/>
+<item href="images/pg247_1.jpg" id="image066" media-type="image/jpeg"/>
+<item href="images/pg264_1.jpg" id="image067" media-type="image/jpeg"/>
+<item href="images/pg266_1.jpg" id="image068" media-type="image/jpeg"/>
+<item href="images/pg266_2.jpg" id="image069" media-type="image/jpeg"/>
+<item href="images/pg267_1.jpg" id="image070" media-type="image/jpeg"/>
+<item href="images/pg26_1.jpg" id="image071" media-type="image/jpeg"/>
+<item href="images/pg270_1.jpg" id="image072" media-type="image/jpeg"/>
+<item href="images/pg272_1.jpg" id="image073" media-type="image/jpeg"/>
+<item href="images/pg28_1.jpg" id="image074" media-type="image/jpeg"/>
+<item href="images/pg292_1.jpg" id="image075" media-type="image/jpeg"/>
+<item href="images/pg296_1.jpg" id="image076" media-type="image/jpeg"/>
+<item href="images/pg297_1.jpg" id="image077" media-type="image/jpeg"/>
+<item href="images/pg298_1.jpg" id="image078" media-type="image/jpeg"/>
+<item href="images/pg316_1.jpg" id="image079" media-type="image/jpeg"/>
+<item href="images/pg328_1.jpg" id="image080" media-type="image/jpeg"/>
+<item href="images/pg334_1.jpg" id="image081" media-type="image/jpeg"/>
+<item href="images/pg40_1.jpg" id="image082" media-type="image/jpeg"/>
+<item href="images/pg43_1.jpg" id="image083" media-type="image/jpeg"/>
+<item href="images/pg45_1.jpg" id="image084" media-type="image/jpeg"/>
+<item href="images/pg46_1.jpg" id="image085" media-type="image/jpeg"/>
+<item href="images/pg47_1.jpg" id="image086" media-type="image/jpeg"/>
+<item href="images/pg48_1.jpg" id="image087" media-type="image/jpeg"/>
+<item href="images/pg52_1.jpg" id="image088" media-type="image/jpeg"/>
+<item href="images/pg56_1.jpg" id="image089" media-type="image/jpeg"/>
+<item href="images/pg59_1.jpg" id="image090" media-type="image/jpeg"/>
+<item href="images/pg60_1.jpg" id="image091" media-type="image/jpeg"/>
+<item href="images/pg60_2.jpg" id="image092" media-type="image/jpeg"/>
+<item href="images/pg62_1.jpg" id="image093" media-type="image/jpeg"/>
+<item href="images/pg65_1.jpg" id="image094" media-type="image/jpeg"/>
+<item href="images/pg67_1.jpg" id="image095" media-type="image/jpeg"/>
+<item href="images/pg68_1.jpg" id="image096" media-type="image/jpeg"/>
+<item href="images/pg71_1.jpg" id="image097" media-type="image/jpeg"/>
+<item href="images/pg73_1.jpg" id="image098" media-type="image/jpeg"/>
+<item href="images/pg83_1.jpg" id="image099" media-type="image/jpeg"/>
+<item href="images/pg85_1.jpg" id="image100" media-type="image/jpeg"/>
+<item href="images/pg85_2.jpg" id="image101" media-type="image/jpeg"/>
+<item href="images/pg86_1.jpg" id="image102" media-type="image/jpeg"/>
+<item href="images/pg87_1.jpg" id="image103" media-type="image/jpeg"/>
+<item href="images/pg88_1.jpg" id="image104" media-type="image/jpeg"/>
+<item href="images/pg89_1.jpg" id="image105" media-type="image/jpeg"/>
+<item href="images/pg90_1.jpg" id="image106" media-type="image/jpeg"/>
+<item href="images/pg91_1.jpg" id="image107" media-type="image/jpeg"/>
+<item href="images/pg92_1.jpg" id="image108" media-type="image/jpeg"/>
+<item href="images/pg93_1.jpg" id="image109" media-type="image/jpeg"/>
+<item href="images/pg94_1.jpg" id="image110" media-type="image/jpeg"/>
+<item href="images/pg96_1.jpg" id="image111" media-type="image/jpeg"/>
+<item href="images/pg97_1.jpg" id="image112" media-type="image/jpeg"/>
+<item href="images/pg98_1.jpg" id="image113" media-type="image/jpeg"/>
+<item href="images/pg99_1.jpg" id="image114" media-type="image/jpeg"/>
+<item href="images/pg99_2.jpg" id="image115" media-type="image/jpeg"/>
+<item href="images/que.jpg" id="image116" media-type="image/jpeg"/>
+<item href="images/star.jpg" id="image117" media-type="image/jpeg"/>
+<item href="images/title.jpg" id="image118" media-type="image/jpeg"/>
+</manifest>
+<spine toc="toc">
+<itemref idref="html-cover-page"/>
+<itemref idref="body002"/>
+<itemref idref="body003"/>
+<itemref idref="body004"/>
+<itemref idref="body005"/>
+<itemref idref="body006"/>
+<itemref idref="body007"/>
+<itemref idref="body008"/>
+<itemref idref="body009"/>
+<itemref idref="body010"/>
+<itemref idref="body011"/>
+<itemref idref="body012"/>
+<itemref idref="body013"/>
+<itemref idref="body014"/>
+<itemref idref="body015"/>
+<itemref idref="body016"/>
+<itemref idref="body017"/>
+<itemref idref="body018"/>
+<itemref idref="body019"/>
+<itemref idref="body020"/>
+<itemref idref="body021"/>
+<itemref idref="body022"/>
+<itemref idref="body023"/>
+<itemref idref="body024"/>
+<itemref idref="body025"/>
+<itemref idref="body026"/>
+</spine>
+<guide>
+<reference href="xhtml/cover.xhtml" title="Cover" type="cover"/>
+<reference href="xhtml/06_Detailed_content.xhtml" title="Table of Contents" type="toc"/>
+<reference href="xhtml/02_Title.xhtml" title="Start" type="text"/>
+</guide>
+</package>

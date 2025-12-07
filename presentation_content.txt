@@ -1,0 +1,281 @@
+
+============================================================
+SLIDE 1
+============================================================
+
+--- Slide Content ---
+A Day in the Life of a Quality ManagerRiverbend Family Clinic: Quality Improvement Initiative Launch
+Mousa Ghannam, DMD 
+BMI 5315: Healthcare Quality Management
+Dr. Hayes
+10/28/2025 
+“Building a culture of continuous improvement through data-driven action.”
+
+--- Speaker Notes ---
+“Good morning, everyone. My name is Mr. Ghannam, and I’m the newly appointed Quality Improvement Manager here at Riverbend Family Clinic.
+As most of you know, Riverbend recently merged with Kaiser Permanente, which brings both exciting opportunities and some growing pains. I know many of you have experienced frustrations — from long patient wait times to inconsistent follow-ups on test results and difficulty reaching staff by phone.
+My goal today is to share a structured plan based on the data we’ve collected and on proven quality improvement principles. Together, I believe we can build a more efficient, patient-centered system that benefits both our team and the people we care for.”
+
+
+============================================================
+SLIDE 2
+============================================================
+
+--- Slide Content ---
+Current Challenges at Riverbend
+Riverbend Family Clinic — busy outpatient primary-care site that sees 13,000 patients annually
+6 Providers, 15 staff
+
+Merged with Kaiser Permanente 4 months ago over 6 week period
+17,500 annual visits (35% increase) 
+Same staffing levels
+
+Promise of enhanced resources and standardization, yet internal data suggests quality has been declined since the merger
+
+Increasing amount of patient feedback in the past few months:
+Long wait times
+Delayed and inconsistent communication about lab test results 
+Difficulty reaching clinic staff by phone
+
+--- Speaker Notes ---
+ Riverbend Family Clinic, a beloved community practice, merged with Kaiser Permanente four months ago. While the merger promised enhanced resources and standardization, the rushed 6-week implementation—compared to the industry standard of 3-6 months—has created significant operational challenges.
+
+============================================================
+SLIDE 3
+============================================================
+
+--- Slide Content ---
+Defining the Quality Problem
+Riverbend Family Clinic is facing three critical performance gaps:
+• Timeliness
+Minimizing wait times (Target: ≤ 15 minutes, CMS CAHPS for Clinician & Group)
+Phone calls returned the same day  (Target: ≥ 95%)
+Lab results returned within 48 hours (Target: ≥ 97%.)
+Delays in patient flow affect CMS and CAHPS “Access to Care” benchmarks on appointment timeliness.
+Effectiveness (Test Result Communication) 
+Consistent communication of test results to patients, appropriate follow-up care based on patient results
+Falls short of The Joint Commission’s PC.02.03.01 standard and CMS eCQM EHRA1 measure for timely communication of test results.
+Patient-Centeredness 
+Clear explanations of test results to patients, of patient based on their values and respect for their preferences and needs
+Impacts patient experience scores under CAHPS communication and access composites — both tied to value-based reimbursement.
+Efficient 
+Efficient and robust patient workflows, tracking calls, and systems to manage test results 
+
+
+--- Speaker Notes ---
+At Riverbend Family Clinic, we identified three major performance gaps that directly affect both patient experience and regulatory compliance: timeliness, effectiveness, and patient-centeredness — with a cross-cutting issue around efficiency.
+1Starting with timeliness, our data show that average wait times are exceeding 15 minutes, and same-day call return rates are falling below the 95% target. Lab result turnaround times are also inconsistent, with many results communicated after the 48-hour benchmark.
+These delays don’t just frustrate patients — they carry regulatory implications. CMS and CAHPS use these exact metrics under the ‘Access to Care’ benchmarks for appointment and response timeliness. That means poor performance here can directly impact patient satisfaction scores and value-based reimbursement.
+
+Moving to effectiveness, the main issue involves test result communication. There’s a lack of consistent follow-up and documentation when abnormal results are identified. This falls short of The Joint Commission’s PC.02.03.01 standard, which requires timely communication of critical test results, and it also conflicts with CMS’s eCQM for Communication of Test Results.
+
+The third gap, patient-centeredness, relates to how results are explained and how patients feel their concerns are respected. Inconsistent communication erodes trust and affects CAHPS ‘Communication’ and ‘Access’ composite scores — both of which are tied to CMS’s Value-Based Purchasing program.
+
+Finally, we identified a need to strengthen efficiency — particularly by optimizing workflows for tracking calls and managing test results. Without efficient systems, even well-trained staff can struggle to meet these timeliness and communication expectations.
+So overall, this slide captures the intersection of quality improvement and regulatory compliance. Improving these metrics isn’t just good practice — it’s essential for maintaining reimbursement, accreditation, and patient trust.
+
+============================================================
+SLIDE 4
+============================================================
+
+--- Slide Content ---
+Stakeholders Overview
+Comprehensive Stakeholder List for Riverbend QI Initiative
+Patients and Families
+Providers
+Nurses and Medical Assistants
+Front Desk and Office Staff
+Clinic Director and Office Manager
+IT and EHR Support Specialists
+Quality Improvement Manager
+Health System Leadership
+Patient Advisor
+Accrediting and Regulatory Bodies
+
+
+--- Speaker Notes ---
+Patients and Families: They’re at the center of this initiative. They expect care that’s timely, safe, and patient-centered — shorter waits, clearer communication, and a sense that their needs actually shape how we deliver care. Their feedback about long wait times and delayed test results is what sparked this quality improvement effort.
+
+Providers: Our physicians, nurse practitioners, and PAs are balancing clinical demands with growing quality expectations. They’re the ones managing patient flow, documentation, and results communication day-to-day. Getting their input early ensures that any workflow or data-tracking changes are clinically feasible and won’t disrupt patient care.
+
+Nurses and Medical Assistants: These are our frontline operators — they manage patient prep, phone triage, and much of the workflow that drives clinic efficiency. They experience the bottlenecks firsthand, and their insight helps identify where small delays snowball into longer wait times or missed calls.
+
+Front Desk and Office Staff: They’re the first voices our patients hear and the first to feel the impact of new scheduling or phone systems. Their role is essential in improving accessibility and ensuring patients experience consistent, coordinated communication.
+
+Clinic Director and Office Manager: As operational leaders, they set the clinic’s priorities and allocate resources. Their support determines whether new processes — like daily huddles or workflow redesign — can actually be implemented and sustained.
+
+IT and EHR Support Specialists: These are our behind-the-scenes enablers. They help map data, automate result notifications, and align the system’s capabilities with our quality goals. Their work ensures our measurements are accurate, timely, and actionable.
+
+Quality Improvement Manager: My role is to coordinate all of these moving parts — turning data and staff feedback into targeted improvement plans. I’m responsible for maintaining structure, managing the QI timeline, and ensuring each stakeholder’s perspective is represented in decision-making.
+
+Health System Leadership: Representing Kaiser Permanente, they provide strategic oversight and ensure our work aligns with enterprise-wide quality goals. They also serve as a bridge between local clinic initiatives and larger system reporting or value-based performance programs.
+
+Patient Advisor: This person brings the patient’s perspective directly into our planning. They help us remember that every metric — every process we improve — ultimately reflects someone’s experience of care.
+
+Accrediting and Regulatory Bodies: These include CMS, The Joint Commission, and state-level regulators. They define and monitor the standards we’re aiming to meet — especially around timeliness, communication of results, and access to care. Their expectations guide our metrics and ensure we remain compliant while improving quality.
+
+============================================================
+SLIDE 5
+============================================================
+
+--- Slide Content ---
+Current Challenges at Riverbend
+
+--- Speaker Notes ---
+ Riverbend Family Clinic, a beloved community practice, merged with Kaiser Permanente four months ago. While the merger promised enhanced resources and standardization, the rushed 6-week implementation—compared to the industry standard of 3-6 months—has created significant operational challenges.
+
+============================================================
+SLIDE 6
+============================================================
+
+--- Slide Content ---
+Current Challenges at Riverbend
+
+--- Speaker Notes ---
+ Riverbend Family Clinic, a beloved community practice, merged with Kaiser Permanente four months ago. While the merger promised enhanced resources and standardization, the rushed 6-week implementation—compared to the industry standard of 3-6 months—has created significant operational challenges.
+
+============================================================
+SLIDE 7
+============================================================
+
+--- Slide Content ---
+Control Chart Analysis
+Key Metrics:
+Wait time upper control limit (UCL): 36.9 minutes
+Same day call return: 82.9% 
+% Test results communicated in 48 hours: 88.1 %
+
+What This Means:
+System is within statistical control
+Common cause variation – fundamental change required to reduce variation
+
+
+
+--- Speaker Notes ---
+The control chart delivers a stark message: our system is fundamentally incapable of meeting the 15-minute target. With an upper control limit of 40.9 minutes, even when operating within normal variation, patients can wait nearly three times our target. This isn't a performance issue—it's a system design failure. 
+
+============================================================
+SLIDE 8
+============================================================
+
+--- Slide Content ---
+Flowchart: Patient calls
+
+--- Speaker Notes ---
+“This flowchart maps out the current-state process for handling patient calls.
+It begins when a patient calls the clinic and the front desk answers. Calls are first categorized as either administrative or clinical. Administrative issues, like scheduling or billing, are usually handled at the front desk — but clinical calls get routed to a medical assistant or nurse for triage.
+The MA or nurse then decides whether the issue requires provider input. If not, they might offer advice, schedule a follow-up, and document the call. But if provider input is needed, a message is sent to the provider’s EHR inbox.
+From there, delays often occur. Provider response times depend on message backlog and prioritization — urgent issues are handled same day, but routine ones can take 1–2 days or more. That lag directly affects patient satisfaction and can increase repeat calls.
+What this map revealed is that the handoff points — particularly between front desk, triage, and providers — are where communication often breaks down.
+This directly informed one of our proposed process measures: the percentage of patient calls returned the same day, and our structural measure on EHR integration, since the phone system currently doesn’t auto-log calls or reminders.
+In the improved future-state process, we’d aim for better triage coverage, a streamlined message prioritization system, and automated routing to reduce these manual steps.”
+
+============================================================
+SLIDE 9
+============================================================
+
+--- Slide Content ---
+Flowchart: Test Result Communication
+
+--- Speaker Notes ---
+“This flowchart shows the current process for lab result communication — another major contributor to patient dissatisfaction and safety risk.
+Once the lab completes testing, results are uploaded to the EHR for provider review. Providers then determine if results are normal or abnormal.
+For normal results, providers often manually create a patient message or portal note. But since this step isn’t automated, it can be delayed — especially when inboxes are backed up.
+For abnormal results, providers typically instruct a nurse to call the patient. However, if the patient can’t be reached, staff may leave a voicemail or create a follow-up task that sometimes remains incomplete. Documentation of these steps in the EHR isn’t always consistent, and some communications happen well beyond the 48-hour benchmark.
+This process highlights several failure points: dependence on manual follow-up, no automation for normal results, and no EHR-based tracking of whether the patient was actually reached.
+From a regulatory perspective, this process directly relates to The Joint Commission’s standard PC.02.03.01, which requires timely communication of critical results, and to CMS eCQM EHRA1, which measures communication of test results.
+These insights led to one of our SMART objectives: ensuring 95% of results are communicated within 48 hours. Implementing EHR auto-release for normal results and standardized follow-up protocols for abnormal ones would help achieve this.
+Overall, this flowchart connects directly to our root cause analysis — showing that workflow fragmentation and manual communication loops are at the core of both patient frustration and regulatory risk.”
+
+============================================================
+SLIDE 10
+============================================================
+
+--- Slide Content ---
+Fishbone Diagram: Patient Communication and Long Wait Times
+
+--- Speaker Notes ---
+“This fishbone diagram helped our team identify the root causes contributing to both long wait times and communication failures at Riverbend Family Clinic.
+We categorized the drivers into four major areas — People, Procedures, Environment, and Equipment — to better understand how system factors interact.
+Under People, we found that staffing shortages and inconsistent triage roles were major contributors. The clinic lost two experienced MAs, and with a 35% increase in patient volume, the remaining staff were stretched thin. That lack of cross-coverage and communication training often caused delayed callbacks or missed follow-up.
+In Procedures, there was no standardized triage process for calls or labs. Walk-ins and late arrivals frequently disrupted scheduling, and the documentation of completed calls was inconsistent, making it hard to track whether patient concerns had been resolved.
+The Environment also played a big role. The post-merger transition was rushed, and the physical layout limited visibility between staff — so even simple communication handoffs could get missed. A noisy, high-traffic workspace added to the challenge.
+Finally, Equipment issues like the EHR inbox backlog, the lack of auto-release for normal results, and a phone system not integrated with the EHR compounded these problems.
+Taken together, these factors explain why both patient wait times and communication reliability have declined.
+The key takeaway here is that no single cause explains the issue — it’s a system-level problem that requires a multifactorial intervention involving staffing, workflow redesign, and better use of technology.”
+
+Based on these findings, our team identified targeted performance measures and SMART objectives designed to address timeliness, communication, and patient-centeredness.
+
+
+============================================================
+SLIDE 11
+============================================================
+
+--- Slide Content ---
+Performance Measures
+Structure measures
+Staffing ratios
+Ensuring that staff capacity matches growth in patient volume
+Training and cross-coverage — % of staff trained in triage and communication workflows (CAHPS survey domain; contributes to CMS Value-Based Purchasing Patient Experience score)
+Training and cross-coverage: % of staff trained to handle triage, result follow-up, or message documentation.
+Process measures
+Average wait times
+% of test results communicated within 48 hours
+% of calls returned the same day
+% of EHR messages closed within 48 hours.
+Outcome measures
+% reduction in patient complaints related to delayed results or unanswered calls.
+% patient satisfaction scores on communication
+Patient Experience
+% satisfied with clarity of result communication (CAHPS Communication composite)
+
+--- Speaker Notes ---
+“To evaluate this quality improvement initiative comprehensively, we’re using a balanced framework that includes structure, process, outcome, and patient experience measures.
+Starting with structure measures, these assess whether the clinic has the right capacity and infrastructure to support improvement. We’re looking at staffing ratios, ensuring that staff capacity keeps pace with patient volume, and confirming that our EHR and phone systems are fully integrated.
+This area is directly tied to The Joint Commission (TJC) and CMS Conditions of Participation, both of which require adequate staffing and communication systems to ensure patient safety. It’s also consistent with the ‘Structure’ domain of the Donabedian model, which emphasizes that system readiness directly influences care quality.
+Moving to process measures, these capture the actions that affect timeliness and communication. We’re tracking average wait times, the percentage of test results communicated within 48 hours, and the percentage of patient calls returned the same day.
+These measures align closely with CMS eCQMs such as Communication of Test Results (EHRA1) and with The Joint Commission’s standards on communication timeliness (PC.02.03.01). They also mirror metrics used in CAHPS Access to Care composites, which measure how quickly patients receive responses and results.
+Under outcome measures, we’re focusing on the impact of these improvements: patient satisfaction, reduction in communication-related complaints, staff satisfaction, and follow-up compliance. These help determine if our workflow redesigns are producing measurable gains in care delivery and perception.
+The regulatory context here is especially important — patient satisfaction scores directly influence CMS Value-Based Purchasing (VBP) and Hospital Consumer Assessment of Healthcare Providers and Systems (HCAHPS/CAHPS) reimbursement metrics. High satisfaction and reduced communication failures are also part of quality reporting requirements under MIPS (Merit-based Incentive Payment System).
+Finally, we’ve included patient experience measures as a distinct category because they bridge outcomes and perception. We’re tracking satisfaction with call responsiveness, clarity of communication, timeliness of results, and ease of reaching the clinic. These reflect the IOM domains of patient-centeredness and timeliness, and are key indicators in both CAHPS and Kaiser Permanente’s internal quality benchmarks.
+Together, these measures not only tell us if we’re improving but also ensure that our metrics are regulatory-aligned, patient-focused, and sustainable within a value-based care framework.”
+
+============================================================
+SLIDE 12
+============================================================
+
+--- Slide Content ---
+Quality Improvement Team Structure
+Team Sponsor: Clinic Director – provides executive authority, removes barriers
+Team Leader: Quality Improvement Manager – coordinates project, manages timeline
+Clinical Representatives:• 1 Physician – offers clinical perspective• 1 Nurse Practitioner – provides workflow insights• 1 Medical Assistant – represents frontline operations
+Operational Staff:• Front Desk Representative – patient flow and scheduling insight• IT/EHR Support Specialist – data extraction, automation, reporting
+Patient Representative:• Patient Advisor – ensures patient experience and expectations are reflected
+Support Roles:• Facilitator – manages meeting process• Data Analyst – tracks and visualizes performance metrics• Recorder – maintains documentation and follow-up actions
+
+--- Speaker Notes ---
+Our quality improvement team is designed to bring together a cross-functional mix of people who understand both the clinical workflow and the patient experience.
+At the top, our team sponsor is the clinic director, who provides executive support and authority to remove barriers when we need resources or policy changes.
+As the QI Manager, I serve as the team leader, coordinating meetings, managing the project timeline, and ensuring our data and interventions align with the clinic’s goals and Kaiser’s quality standards.
+We’ve included clinical representatives — a physician, nurse practitioner, and medical assistant — because they each bring a different view of how care is delivered. The MA understands patient flow and daily bottlenecks, while the NP and physician can help ensure our interventions are clinically feasible.
+From the operational side, we have a front desk representative, who helps us understand scheduling challenges and phone triage patterns, and an IT/EHR specialist, who supports us with data reports, dashboards, and automation.
+We’ve also added a patient advisor, whose input keeps us grounded in the patient experience — making sure our solutions actually improve access and communication from their perspective.
+Finally, we’ve included support roles like a facilitator, data analyst, and recorder. The facilitator helps keep meetings structured, the data analyst tracks our metrics, and the recorder documents discussions and follow-ups so we can maintain accountability.
+Together, this structure balances clinical, operational, and technical expertise with the patient voice, ensuring our quality improvement initiative is both evidence-based and person-centered.
+
+============================================================
+SLIDE 13
+============================================================
+
+--- Slide Content ---
+Defining the Quality Problem
+Navigating the Storming Stage• Expect initial resistance as staff adapt to new processes.• Use empathy, transparency, and active listening to build trust.• Reinforce that feedback and uncertainty are normal parts of change.
+Leadership Support and Early Wins• Clinic leadership will participate visibly in QI meetings and recognize staff contributions.• Start with small, achievable improvements (e.g., same-day call response pilot) to build momentum.• Celebrate early successes to reinforce engagement and reduce skepticism.
+Alignment with the Triple Aim• Better Care → Improve timeliness, communication, and consistency of service.• Healthier People → Strengthen continuity of care through prompt follow-up and test result delivery.• Affordable Cost → Reduce inefficiencies and repeat visits through improved workflow reliability.
+
+--- Speaker Notes ---
+“Cultural readiness is just as important as technical readiness for a successful quality improvement initiative.
+At Riverbend, we’re anticipating what’s known as the ‘storming stage’ — that natural period of pushback or uncertainty that happens when processes change. Staff may question the new workflows or feel uneasy about being measured. To manage this, our focus will be on empathy, transparency, and communication — reminding everyone that this phase is temporary and that feedback is welcome.
+Leadership visibility is key here. Our clinic director and office manager will actively participate in QI meetings, recognizing staff contributions and helping remove barriers. We’ll also target early wins, like piloting same-day call return procedures or standardized test result templates, to show tangible progress and build morale quickly.
+Finally, we’re aligning this initiative with the Triple Aim — improving patient care, promoting population health, and reducing unnecessary costs. For Riverbend, that means delivering better care through timeliness and communication, supporting healthier patients through continuity of follow-up, and lowering costs by reducing inefficiencies and repeat calls or visits.
+By addressing these cultural factors up front, we’re not just implementing process changes — we’re building a foundation for long-term quality improvement.”

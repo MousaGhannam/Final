@@ -1,0 +1,593 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ncx version="2005-1" xml:lang="en" xmlns="http://www.daisy.org/z3986/2005/ncx/">
+<head>
+<meta name="dtb:uid" content="urn:isbn:9781640553620"/>
+<meta name="dtb:depth" content="1"/>
+<meta name="dtb:totalPageCount" content="416"/>
+<meta name="dtb:maxPageNumber" content="416"/>
+</head>
+<docTitle><text>Introduction to Healthcare Quality Management</text></docTitle>
+<docAuthor><text>Patrice L. Spath and Kenneth A. Devane</text></docAuthor>
+<navMap>
+<navPoint id="NavPoint-1" playOrder="1"><navLabel><text>Cover</text></navLabel><content src="xhtml/cover.xhtml"/></navPoint>
+<navPoint id="NavPoint-2" playOrder="2"><navLabel><text>Title Page</text></navLabel><content src="xhtml/02_Title.xhtml"/></navPoint>
+<navPoint id="NavPoint-3" playOrder="3"><navLabel><text>Copyright</text></navLabel><content src="xhtml/03_copyright.xhtml"/></navPoint>
+<navPoint id="NavPoint-4" playOrder="4"><navLabel><text>Brief Contents</text></navLabel><content src="xhtml/05_Brief_content.xhtml"/></navPoint>
+<navPoint id="NavPoint-5" playOrder="5"><navLabel><text>Detailed Contents</text></navLabel><content src="xhtml/06_Detailed_content.xhtml"/></navPoint>
+<navPoint id="NavPoint-6" playOrder="6"><navLabel><text>Foreword</text></navLabel><content src="xhtml/07_Foreword.xhtml"/></navPoint>
+<navPoint id="NavPoint-7" playOrder="7"><navLabel><text>Preface</text></navLabel><content src="xhtml/08_Preface.xhtml"/></navPoint>
+<navPoint id="NavPoint-8" playOrder="8"><navLabel><text>Chapter 1 Focus on Quality</text></navLabel><content src="xhtml/09_chapter01.xhtml"/></navPoint>
+<navPoint id="NavPoint-9" playOrder="9"><navLabel><text>Learning Objectives</text></navLabel><content src="xhtml/09_chapter01.xhtml#ch1-1"/></navPoint>
+<navPoint id="NavPoint-10" playOrder="10"><navLabel><text>Key Words</text></navLabel><content src="xhtml/09_chapter01.xhtml#ch1-2"/></navPoint>
+<navPoint id="NavPoint-11" playOrder="11"><navLabel><text>What Is Quality?</text></navLabel><content src="xhtml/09_chapter01.xhtml#ch1-3"/></navPoint>
+<navPoint id="NavPoint-12" playOrder="12"><navLabel><text>Healthcare Quality</text></navLabel><content src="xhtml/09_chapter01.xhtml#ch1-4"/></navPoint>
+<navPoint id="NavPoint-13" playOrder="13"><navLabel><text>Conclusion</text></navLabel><content src="xhtml/09_chapter01.xhtml#ch1-5"/></navPoint>
+<navPoint id="NavPoint-14" playOrder="14"><navLabel><text>For Discussion</text></navLabel><content src="xhtml/09_chapter01.xhtml#ch1-6"/></navPoint>
+<navPoint id="NavPoint-15" playOrder="15"><navLabel><text>Websites</text></navLabel><content src="xhtml/09_chapter01.xhtml#ch1-7"/></navPoint>
+<navPoint id="NavPoint-16" playOrder="16"><navLabel><text>References</text></navLabel><content src="xhtml/09_chapter01.xhtml#ch1-8"/></navPoint>
+<navPoint id="NavPoint-17" playOrder="17"><navLabel><text>Chapter 2 Quality Management Building Blocks</text></navLabel><content src="xhtml/10_chapter02.xhtml"/></navPoint>
+<navPoint id="NavPoint-18" playOrder="18"><navLabel><text>Learning Objectives</text></navLabel><content src="xhtml/10_chapter02.xhtml#ch2-1"/></navPoint>
+<navPoint id="NavPoint-19" playOrder="19"><navLabel><text>Key Words</text></navLabel><content src="xhtml/10_chapter02.xhtml#ch2-2"/></navPoint>
+<navPoint id="NavPoint-20" playOrder="20"><navLabel><text>Quality Management Activities</text></navLabel><content src="xhtml/10_chapter02.xhtml#ch2-3"/></navPoint>
+<navPoint id="NavPoint-21" playOrder="21"><navLabel><text>Case Study</text></navLabel><content src="xhtml/10_chapter02.xhtml#ch2-4"/></navPoint>
+<navPoint id="NavPoint-22" playOrder="22"><navLabel><text>Quality Management Milestones in Industry and Healthcare</text></navLabel><content src="xhtml/10_chapter02.xhtml#ch2-5"/></navPoint>
+<navPoint id="NavPoint-23" playOrder="23"><navLabel><text>External Forces Affecting Healthcare Quality Management</text></navLabel><content src="xhtml/10_chapter02.xhtml#ch2-6"/></navPoint>
+<navPoint id="NavPoint-24" playOrder="24"><navLabel><text>Quality Management Requirements</text></navLabel><content src="xhtml/10_chapter02.xhtml#ch2-7"/></navPoint>
+<navPoint id="NavPoint-25" playOrder="25"><navLabel><text>Conclusion</text></navLabel><content src="xhtml/10_chapter02.xhtml#ch2-8"/></navPoint>
+<navPoint id="NavPoint-26" playOrder="26"><navLabel><text>For Discussion</text></navLabel><content src="xhtml/10_chapter02.xhtml#ch2-9"/></navPoint>
+<navPoint id="NavPoint-27" playOrder="27"><navLabel><text>Websites</text></navLabel><content src="xhtml/10_chapter02.xhtml#ch2-10"/></navPoint>
+<navPoint id="NavPoint-28" playOrder="28"><navLabel><text>References</text></navLabel><content src="xhtml/10_chapter02.xhtml#ch2-11"/></navPoint>
+<navPoint id="NavPoint-29" playOrder="29"><navLabel><text>Chapter 3 Measuring Performance</text></navLabel><content src="xhtml/11_chapter03.xhtml"/></navPoint>
+<navPoint id="NavPoint-30" playOrder="30"><navLabel><text>Learning Objectives</text></navLabel><content src="xhtml/11_chapter03.xhtml#ch3-1"/></navPoint>
+<navPoint id="NavPoint-31" playOrder="31"><navLabel><text>Key Words</text></navLabel><content src="xhtml/11_chapter03.xhtml#ch3-2"/></navPoint>
+<navPoint id="NavPoint-32" playOrder="32"><navLabel><text>Measurement in Quality Management</text></navLabel><content src="xhtml/11_chapter03.xhtml#ch3-3"/></navPoint>
+<navPoint id="NavPoint-33" playOrder="33"><navLabel><text>Case Study</text></navLabel><content src="xhtml/11_chapter03.xhtml#ch3-4"/></navPoint>
+<navPoint id="NavPoint-34" playOrder="34"><navLabel><text>Measurement Characteristics</text></navLabel><content src="xhtml/11_chapter03.xhtml#ch3-5"/></navPoint>
+<navPoint id="NavPoint-35" playOrder="35"><navLabel><text>Measurement Categories</text></navLabel><content src="xhtml/11_chapter03.xhtml#ch3-6"/></navPoint>
+<navPoint id="NavPoint-36" playOrder="36"><navLabel><text>Selecting Performance Measures</text></navLabel><content src="xhtml/11_chapter03.xhtml#ch3-7"/></navPoint>
+<navPoint id="NavPoint-37" playOrder="37"><navLabel><text>Constructing Measures</text></navLabel><content src="xhtml/11_chapter03.xhtml#ch3-8"/></navPoint>
+<navPoint id="NavPoint-38" playOrder="38"><navLabel><text>Measures of Clinical Decision-Making</text></navLabel><content src="xhtml/11_chapter03.xhtml#ch3-9"/></navPoint>
+<navPoint id="NavPoint-39" playOrder="39"><navLabel><text>Balanced Scorecard of Measures</text></navLabel><content src="xhtml/11_chapter03.xhtml#ch3-10"/></navPoint>
+<navPoint id="NavPoint-40" playOrder="40"><navLabel><text>Conclusion</text></navLabel><content src="xhtml/11_chapter03.xhtml#ch3-11"/></navPoint>
+<navPoint id="NavPoint-41" playOrder="41"><navLabel><text>For Discussion</text></navLabel><content src="xhtml/11_chapter03.xhtml#ch3-12"/></navPoint>
+<navPoint id="NavPoint-42" playOrder="42"><navLabel><text>Websites</text></navLabel><content src="xhtml/11_chapter03.xhtml#ch3-13"/></navPoint>
+<navPoint id="NavPoint-43" playOrder="43"><navLabel><text>References</text></navLabel><content src="xhtml/11_chapter03.xhtml#ch3-14"/></navPoint>
+<navPoint id="NavPoint-44" playOrder="44"><navLabel><text>Chapter 4 Evaluating Performance</text></navLabel><content src="xhtml/12_chapter04.xhtml"/></navPoint>
+<navPoint id="NavPoint-45" playOrder="45"><navLabel><text>Learning Objectives</text></navLabel><content src="xhtml/12_chapter04.xhtml#ch4-1"/></navPoint>
+<navPoint id="NavPoint-46" playOrder="46"><navLabel><text>Key Words</text></navLabel><content src="xhtml/12_chapter04.xhtml#ch4-2"/></navPoint>
+<navPoint id="NavPoint-47" playOrder="47"><navLabel><text>Assessment in Quality Management</text></navLabel><content src="xhtml/12_chapter04.xhtml#ch4-3"/></navPoint>
+<navPoint id="NavPoint-48" playOrder="48"><navLabel><text>Display Data</text></navLabel><content src="xhtml/12_chapter04.xhtml#ch4-4"/></navPoint>
+<navPoint id="NavPoint-49" playOrder="49"><navLabel><text>Case Study</text></navLabel><content src="xhtml/12_chapter04.xhtml#ch4-5"/></navPoint>
+<navPoint id="NavPoint-50" playOrder="50"><navLabel><text>Compare Results with Expectations</text></navLabel><content src="xhtml/12_chapter04.xhtml#ch4-6"/></navPoint>
+<navPoint id="NavPoint-51" playOrder="51"><navLabel><text>Determine Need for Action</text></navLabel><content src="xhtml/12_chapter04.xhtml#ch4-7"/></navPoint>
+<navPoint id="NavPoint-52" playOrder="52"><navLabel><text>Conclusion</text></navLabel><content src="xhtml/12_chapter04.xhtml#ch4-8"/></navPoint>
+<navPoint id="NavPoint-53" playOrder="53"><navLabel><text>For Discussion</text></navLabel><content src="xhtml/12_chapter04.xhtml#ch4-9"/></navPoint>
+<navPoint id="NavPoint-54" playOrder="54"><navLabel><text>Websites</text></navLabel><content src="xhtml/12_chapter04.xhtml#ch4-10"/></navPoint>
+<navPoint id="NavPoint-55" playOrder="55"><navLabel><text>Statistical Process Control Resources</text></navLabel><content src="xhtml/12_chapter04.xhtml#ch4-11"/></navPoint>
+<navPoint id="NavPoint-56" playOrder="56"><navLabel><text>References</text></navLabel><content src="xhtml/12_chapter04.xhtml#ch4-12"/></navPoint>
+<navPoint id="NavPoint-57" playOrder="57"><navLabel><text>Chapter 5 Continuous Improvement</text></navLabel><content src="xhtml/13_chapter05.xhtml"/></navPoint>
+<navPoint id="NavPoint-58" playOrder="58"><navLabel><text>Learning Objectives</text></navLabel><content src="xhtml/13_chapter05.xhtml#ch5-1"/></navPoint>
+<navPoint id="NavPoint-59" playOrder="59"><navLabel><text>Key Words</text></navLabel><content src="xhtml/13_chapter05.xhtml#ch5-2"/></navPoint>
+<navPoint id="NavPoint-60" playOrder="60"><navLabel><text>Improvement in Quality Management 122</text></navLabel><content src="xhtml/13_chapter05.xhtml#ch5-3"/></navPoint>
+<navPoint id="NavPoint-61" playOrder="61"><navLabel><text>Case Study</text></navLabel><content src="xhtml/13_chapter05.xhtml#ch5-4"/></navPoint>
+<navPoint id="NavPoint-62" playOrder="62"><navLabel><text>Performance Improvement Steps 125</text></navLabel><content src="xhtml/13_chapter05.xhtml#ch5-5"/></navPoint>
+<navPoint id="NavPoint-63" playOrder="63"><navLabel><text>Conclusion</text></navLabel><content src="xhtml/13_chapter05.xhtml#ch5-6"/></navPoint>
+<navPoint id="NavPoint-64" playOrder="64"><navLabel><text>For Discussion</text></navLabel><content src="xhtml/13_chapter05.xhtml#ch5-7"/></navPoint>
+<navPoint id="NavPoint-65" playOrder="65"><navLabel><text>Websites</text></navLabel><content src="xhtml/13_chapter05.xhtml#ch5-8"/></navPoint>
+<navPoint id="NavPoint-66" playOrder="66"><navLabel><text>References</text></navLabel><content src="xhtml/13_chapter05.xhtml#ch5-9"/></navPoint>
+<navPoint id="NavPoint-67" playOrder="67"><navLabel><text>Chapter 6 Performance Improvement Tools</text></navLabel><content src="xhtml/14_chapter06.xhtml"/></navPoint>
+<navPoint id="NavPoint-68" playOrder="68"><navLabel><text>Learning Objectives</text></navLabel><content src="xhtml/14_chapter06.xhtml#ch6-1"/></navPoint>
+<navPoint id="NavPoint-69" playOrder="69"><navLabel><text>Key Words</text></navLabel><content src="xhtml/14_chapter06.xhtml#ch6-2"/></navPoint>
+<navPoint id="NavPoint-70" playOrder="70"><navLabel><text>Qualitative Improvement Tools</text></navLabel><content src="xhtml/14_chapter06.xhtml#ch6-3"/></navPoint>
+<navPoint id="NavPoint-71" playOrder="71"><navLabel><text>Improvement Project Reports</text></navLabel><content src="xhtml/14_chapter06.xhtml#ch6-4"/></navPoint>
+<navPoint id="NavPoint-72" playOrder="72"><navLabel><text>Conclusion</text></navLabel><content src="xhtml/14_chapter06.xhtml#ch6-5"/></navPoint>
+<navPoint id="NavPoint-73" playOrder="73"><navLabel><text>For Discussion</text></navLabel><content src="xhtml/14_chapter06.xhtml#ch6-6"/></navPoint>
+<navPoint id="NavPoint-74" playOrder="74"><navLabel><text>Websites</text></navLabel><content src="xhtml/14_chapter06.xhtml#ch6-7"/></navPoint>
+<navPoint id="NavPoint-75" playOrder="75"><navLabel><text>References</text></navLabel><content src="xhtml/14_chapter06.xhtml#ch6-8"/></navPoint>
+<navPoint id="NavPoint-76" playOrder="76"><navLabel><text>Chapter 7 Improvement Project Teams</text></navLabel><content src="xhtml/15_chapter07.xhtml"/></navPoint>
+<navPoint id="NavPoint-77" playOrder="77"><navLabel><text>Learning Objectives</text></navLabel><content src="xhtml/15_chapter07.xhtml#ch7-1"/></navPoint>
+<navPoint id="NavPoint-78" playOrder="78"><navLabel><text>Key Words</text></navLabel><content src="xhtml/15_chapter07.xhtml#ch7-2"/></navPoint>
+<navPoint id="NavPoint-79" playOrder="79"><navLabel><text>Project Participants</text></navLabel><content src="xhtml/15_chapter07.xhtml#ch7-3"/></navPoint>
+<navPoint id="NavPoint-80" playOrder="80"><navLabel><text>Team Meetings</text></navLabel><content src="xhtml/15_chapter07.xhtml#ch7-4"/></navPoint>
+<navPoint id="NavPoint-81" playOrder="81"><navLabel><text>Team Dynamics</text></navLabel><content src="xhtml/15_chapter07.xhtml#ch7-5"/></navPoint>
+<navPoint id="NavPoint-82" playOrder="82"><navLabel><text>Conclusion</text></navLabel><content src="xhtml/15_chapter07.xhtml#ch7-6"/></navPoint>
+<navPoint id="NavPoint-83" playOrder="83"><navLabel><text>For Discussion</text></navLabel><content src="xhtml/15_chapter07.xhtml#ch7-7"/></navPoint>
+<navPoint id="NavPoint-84" playOrder="84"><navLabel><text>Websites</text></navLabel><content src="xhtml/15_chapter07.xhtml#ch7-8"/></navPoint>
+<navPoint id="NavPoint-85" playOrder="85"><navLabel><text>References</text></navLabel><content src="xhtml/15_chapter07.xhtml#ch7-9"/></navPoint>
+<navPoint id="NavPoint-86" playOrder="86"><navLabel><text>Chapter 8 Improving Patient Safety</text></navLabel><content src="xhtml/16_chapter08.xhtml"/></navPoint>
+<navPoint id="NavPoint-87" playOrder="87"><navLabel><text>Learning Objectives</text></navLabel><content src="xhtml/16_chapter08.xhtml#ch8-1"/></navPoint>
+<navPoint id="NavPoint-88" playOrder="88"><navLabel><text>Key Words</text></navLabel><content src="xhtml/16_chapter08.xhtml#ch8-2"/></navPoint>
+<navPoint id="NavPoint-89" playOrder="89"><navLabel><text>Safety in Healthcare</text></navLabel><content src="xhtml/16_chapter08.xhtml#ch8-3"/></navPoint>
+<navPoint id="NavPoint-90" playOrder="90"><navLabel><text>Preventing Mistakes</text></navLabel><content src="xhtml/16_chapter08.xhtml#ch8-4"/></navPoint>
+<navPoint id="NavPoint-91" playOrder="91"><navLabel><text>Measuring Patient Safety</text></navLabel><content src="xhtml/16_chapter08.xhtml#ch8-5"/></navPoint>
+<navPoint id="NavPoint-92" playOrder="92"><navLabel><text>Improving Patient Safety</text></navLabel><content src="xhtml/16_chapter08.xhtml#ch8-6"/></navPoint>
+<navPoint id="NavPoint-93" playOrder="93"><navLabel><text>Patient Engagement in Safety</text></navLabel><content src="xhtml/16_chapter08.xhtml#ch8-7"/></navPoint>
+<navPoint id="NavPoint-94" playOrder="94"><navLabel><text>Conclusion</text></navLabel><content src="xhtml/16_chapter08.xhtml#ch8-8"/></navPoint>
+<navPoint id="NavPoint-95" playOrder="95"><navLabel><text>For Discussion</text></navLabel><content src="xhtml/16_chapter08.xhtml#ch8-9"/></navPoint>
+<navPoint id="NavPoint-96" playOrder="96"><navLabel><text>Websites</text></navLabel><content src="xhtml/16_chapter08.xhtml#ch8-10"/></navPoint>
+<navPoint id="NavPoint-97" playOrder="97"><navLabel><text>References</text></navLabel><content src="xhtml/16_chapter08.xhtml#ch8-11"/></navPoint>
+<navPoint id="NavPoint-98" playOrder="98"><navLabel><text>Chapter 9 Achieving Reliable Quality and Safety</text></navLabel><content src="xhtml/17_chapter09.xhtml"/></navPoint>
+<navPoint id="NavPoint-99" playOrder="99"><navLabel><text>Learning Objectives</text></navLabel><content src="xhtml/17_chapter09.xhtml#ch9-1"/></navPoint>
+<navPoint id="NavPoint-100" playOrder="100"><navLabel><text>Key Words</text></navLabel><content src="xhtml/17_chapter09.xhtml#ch9-2"/></navPoint>
+<navPoint id="NavPoint-101" playOrder="101"><navLabel><text>Reliable Performance</text></navLabel><content src="xhtml/17_chapter09.xhtml#ch9-3"/></navPoint>
+<navPoint id="NavPoint-102" playOrder="102"><navLabel><text>Applying Reliability Principles</text></navLabel><content src="xhtml/17_chapter09.xhtml#ch9-4"/></navPoint>
+<navPoint id="NavPoint-103" playOrder="103"><navLabel><text>Case Study</text></navLabel><content src="xhtml/17_chapter09.xhtml#ch9-5"/></navPoint>
+<navPoint id="NavPoint-104" playOrder="104"><navLabel><text>Monitoring Performance</text></navLabel><content src="xhtml/17_chapter09.xhtml#ch9-6"/></navPoint>
+<navPoint id="NavPoint-105" playOrder="105"><navLabel><text>Conclusion</text></navLabel><content src="xhtml/17_chapter09.xhtml#ch9-7"/></navPoint>
+<navPoint id="NavPoint-106" playOrder="106"><navLabel><text>For Discussion</text></navLabel><content src="xhtml/17_chapter09.xhtml#ch9-8"/></navPoint>
+<navPoint id="NavPoint-107" playOrder="107"><navLabel><text>Websites</text></navLabel><content src="xhtml/17_chapter09.xhtml#ch9-9"/></navPoint>
+<navPoint id="NavPoint-108" playOrder="108"><navLabel><text>References</text></navLabel><content src="xhtml/17_chapter09.xhtml#ch9-10"/></navPoint>
+<navPoint id="NavPoint-109" playOrder="109"><navLabel><text>Chapter 10 Managing the Use of Healthcare Resources</text></navLabel><content src="xhtml/18_chapter10.xhtml"/></navPoint>
+<navPoint id="NavPoint-110" playOrder="110"><navLabel><text>Learning Objectives</text></navLabel><content src="xhtml/18_chapter10.xhtml#ch10-1"/></navPoint>
+<navPoint id="NavPoint-111" playOrder="111"><navLabel><text>Key Words</text></navLabel><content src="xhtml/18_chapter10.xhtml#ch10-2"/></navPoint>
+<navPoint id="NavPoint-112" playOrder="112"><navLabel><text>Utilization Management</text></navLabel><content src="xhtml/18_chapter10.xhtml#ch10-3"/></navPoint>
+<navPoint id="NavPoint-113" playOrder="113"><navLabel><text>Defining Appropriate Services</text></navLabel><content src="xhtml/18_chapter10.xhtml#ch10-4"/></navPoint>
+<navPoint id="NavPoint-114" playOrder="114"><navLabel><text>Measurement and Assessment</text></navLabel><content src="xhtml/18_chapter10.xhtml#ch10-5"/></navPoint>
+<navPoint id="NavPoint-115" playOrder="115"><navLabel><text>Utilization Improvement</text></navLabel><content src="xhtml/18_chapter10.xhtml#ch10-6"/></navPoint>
+<navPoint id="NavPoint-116" playOrder="116"><navLabel><text>Discharge Planning</text></navLabel><content src="xhtml/18_chapter10.xhtml#ch10-7"/></navPoint>
+<navPoint id="NavPoint-117" playOrder="117"><navLabel><text>Case Study</text></navLabel><content src="xhtml/18_chapter10.xhtml#ch10-8"/></navPoint>
+<navPoint id="NavPoint-118" playOrder="118"><navLabel><text>Utilization Management Structure</text></navLabel><content src="xhtml/18_chapter10.xhtml#ch10-9"/></navPoint>
+<navPoint id="NavPoint-119" playOrder="119"><navLabel><text>Conclusion</text></navLabel><content src="xhtml/18_chapter10.xhtml#ch10-10"/></navPoint>
+<navPoint id="NavPoint-120" playOrder="120"><navLabel><text>For Discussion</text></navLabel><content src="xhtml/18_chapter10.xhtml#ch10-11"/></navPoint>
+<navPoint id="NavPoint-121" playOrder="121"><navLabel><text>Websites</text></navLabel><content src="xhtml/18_chapter10.xhtml#ch10-12"/></navPoint>
+<navPoint id="NavPoint-122" playOrder="122"><navLabel><text>References</text></navLabel><content src="xhtml/18_chapter10.xhtml#ch10-13"/></navPoint>
+<navPoint id="NavPoint-123" playOrder="123"><navLabel><text>Chapter 11 Managing Quality in Population Health Care</text></navLabel><content src="xhtml/19_chapter11.xhtml"/></navPoint>
+<navPoint id="NavPoint-124" playOrder="124"><navLabel><text>Learning Objectives</text></navLabel><content src="xhtml/19_chapter11.xhtml#ch11-1"/></navPoint>
+<navPoint id="NavPoint-125" playOrder="125"><navLabel><text>Key Words</text></navLabel><content src="xhtml/19_chapter11.xhtml#ch11-2"/></navPoint>
+<navPoint id="NavPoint-126" playOrder="126"><navLabel><text>Provider Involvement in Population Health Care</text></navLabel><content src="xhtml/19_chapter11.xhtml#ch11-3"/></navPoint>
+<navPoint id="NavPoint-127" playOrder="127"><navLabel><text>Provider Strategies for Population Health Care</text></navLabel><content src="xhtml/19_chapter11.xhtml#ch11-4"/></navPoint>
+<navPoint id="NavPoint-128" playOrder="128"><navLabel><text>Case Study</text></navLabel><content src="xhtml/19_chapter11.xhtml#ch11-5"/></navPoint>
+<navPoint id="NavPoint-129" playOrder="129"><navLabel><text>Quality Management in Population Health Care</text></navLabel><content src="xhtml/19_chapter11.xhtml#ch11-6"/></navPoint>
+<navPoint id="NavPoint-130" playOrder="130"><navLabel><text>Case Study</text></navLabel><content src="xhtml/19_chapter11.xhtml#ch11-7"/></navPoint>
+<navPoint id="NavPoint-131" playOrder="131"><navLabel><text>Conclusion</text></navLabel><content src="xhtml/19_chapter11.xhtml#ch11-8"/></navPoint>
+<navPoint id="NavPoint-132" playOrder="132"><navLabel><text>For Discussion</text></navLabel><content src="xhtml/19_chapter11.xhtml#ch11-9"/></navPoint>
+<navPoint id="NavPoint-133" playOrder="133"><navLabel><text>Websites</text></navLabel><content src="xhtml/19_chapter11.xhtml#ch11-10"/></navPoint>
+<navPoint id="NavPoint-134" playOrder="134"><navLabel><text>References</text></navLabel><content src="xhtml/19_chapter11.xhtml#ch11-11"/></navPoint>
+<navPoint id="NavPoint-135" playOrder="135"><navLabel><text>Chapter 12 Achieving Sustainable Performance</text></navLabel><content src="xhtml/20_chapter12.xhtml"/></navPoint>
+<navPoint id="NavPoint-136" playOrder="136"><navLabel><text>Learning Objectives</text></navLabel><content src="xhtml/20_chapter12.xhtml#ch12-1"/></navPoint>
+<navPoint id="NavPoint-137" playOrder="137"><navLabel><text>Key Words</text></navLabel><content src="xhtml/20_chapter12.xhtml#ch12-2"/></navPoint>
+<navPoint id="NavPoint-138" playOrder="138"><navLabel><text>Examine What Happened</text></navLabel><content src="xhtml/20_chapter12.xhtml#ch12-3"/></navPoint>
+<navPoint id="NavPoint-139" playOrder="139"><navLabel><text>Explore Behaviors</text></navLabel><content src="xhtml/20_chapter12.xhtml#ch12-4"/></navPoint>
+<navPoint id="NavPoint-140" playOrder="140"><navLabel><text>Create Sustained Change</text></navLabel><content src="xhtml/20_chapter12.xhtml#ch12-5"/></navPoint>
+<navPoint id="NavPoint-141" playOrder="141"><navLabel><text>Change Management</text></navLabel><content src="xhtml/20_chapter12.xhtml#ch12-6"/></navPoint>
+<navPoint id="NavPoint-142" playOrder="142"><navLabel><text>Education and Training</text></navLabel><content src="xhtml/20_chapter12.xhtml#ch12-7"/></navPoint>
+<navPoint id="NavPoint-143" playOrder="143"><navLabel><text>Spreading Change</text></navLabel><content src="xhtml/20_chapter12.xhtml#ch12-8"/></navPoint>
+<navPoint id="NavPoint-144" playOrder="144"><navLabel><text>Conclusion</text></navLabel><content src="xhtml/20_chapter12.xhtml#ch12-9"/></navPoint>
+<navPoint id="NavPoint-145" playOrder="145"><navLabel><text>For Discussion</text></navLabel><content src="xhtml/20_chapter12.xhtml#ch12-10"/></navPoint>
+<navPoint id="NavPoint-146" playOrder="146"><navLabel><text>Websites</text></navLabel><content src="xhtml/20_chapter12.xhtml#ch12-11"/></navPoint>
+<navPoint id="NavPoint-147" playOrder="147"><navLabel><text>References</text></navLabel><content src="xhtml/20_chapter12.xhtml#ch12-12"/></navPoint>
+<navPoint id="NavPoint-148" playOrder="148"><navLabel><text>Chapter 13 Organizing for Quality</text></navLabel><content src="xhtml/21_chapter13.xhtml"/></navPoint>
+<navPoint id="NavPoint-149" playOrder="149"><navLabel><text>Learning Objectives</text></navLabel><content src="xhtml/21_chapter13.xhtml#ch13-1"/></navPoint>
+<navPoint id="NavPoint-150" playOrder="150"><navLabel><text>Key Words</text></navLabel><content src="xhtml/21_chapter13.xhtml#ch13-2"/></navPoint>
+<navPoint id="NavPoint-151" playOrder="151"><navLabel><text>Quality Management System</text></navLabel><content src="xhtml/21_chapter13.xhtml#ch13-3"/></navPoint>
+<navPoint id="NavPoint-152" playOrder="152"><navLabel><text>Quality Management Plan</text></navLabel><content src="xhtml/21_chapter13.xhtml#ch13-4"/></navPoint>
+<navPoint id="NavPoint-153" playOrder="153"><navLabel><text>A Hospitable Environment</text></navLabel><content src="xhtml/21_chapter13.xhtml#ch13-5"/></navPoint>
+<navPoint id="NavPoint-154" playOrder="154"><navLabel><text>Conclusion</text></navLabel><content src="xhtml/21_chapter13.xhtml#ch13-6"/></navPoint>
+<navPoint id="NavPoint-155" playOrder="155"><navLabel><text>For Discussion</text></navLabel><content src="xhtml/21_chapter13.xhtml#ch13-7"/></navPoint>
+<navPoint id="NavPoint-156" playOrder="156"><navLabel><text>Certification Information for Quality Support Professionals</text></navLabel><content src="xhtml/21_chapter13.xhtml#ch13-8"/></navPoint>
+<navPoint id="NavPoint-157" playOrder="157"><navLabel><text>Websites</text></navLabel><content src="xhtml/21_chapter13.xhtml#ch13-9"/></navPoint>
+<navPoint id="NavPoint-158" playOrder="158"><navLabel><text>References</text></navLabel><content src="xhtml/21_chapter13.xhtml#ch13-10"/></navPoint>
+<navPoint id="NavPoint-159" playOrder="159"><navLabel><text>Glossary</text></navLabel><content src="xhtml/22_glossary.xhtml"/></navPoint>
+<navPoint id="NavPoint-160" playOrder="160"><navLabel><text>Index</text></navLabel><content src="xhtml/23_Index.xhtml"/></navPoint>
+<navPoint id="NavPoint-161" playOrder="161"><navLabel><text>About the Authors</text></navLabel><content src="xhtml/24_about_author.xhtml"/></navPoint>
+<navPoint id="NavPoint-162" playOrder="162"><navLabel><text>Back Cover</text></navLabel><content src="xhtml/bcover.xhtml"/></navPoint>
+</navMap>
+<pageList>
+<pageTarget id="cover" type="normal" value="Cover Page"><navLabel><text>Cover Page</text></navLabel><content src="xhtml/cover.xhtml"/></pageTarget>
+<pageTarget id="page_ii" type="normal" value="ii"><navLabel><text>ii</text></navLabel><content src="xhtml/01_Series_page.xhtml#page_ii"/></pageTarget>
+<pageTarget id="page_iii" type="normal" value="iii"><navLabel><text>iii</text></navLabel><content src="xhtml/02_Title.xhtml#page_iii"/></pageTarget>
+<pageTarget id="page_iv" type="normal" value="iv"><navLabel><text>iv</text></navLabel><content src="xhtml/03_copyright.xhtml#page_iv"/></pageTarget>
+<pageTarget id="page_v" type="normal" value="v"><navLabel><text>v</text></navLabel><content src="xhtml/04_Dedication.xhtml#page_v"/></pageTarget>
+<pageTarget id="page_vi" type="normal" value="vi"><navLabel><text>vi</text></navLabel><content src="xhtml/05_Brief_content.xhtml#page_vi"/></pageTarget>
+<pageTarget id="page_vii" type="normal" value="vii"><navLabel><text>vii</text></navLabel><content src="xhtml/05_Brief_content.xhtml#page_vii"/></pageTarget>
+<pageTarget id="page_viii" type="normal" value="viii"><navLabel><text>viii</text></navLabel><content src="xhtml/05_Brief_content.xhtml#page_viii"/></pageTarget>
+<pageTarget id="page_ix" type="normal" value="ix"><navLabel><text>ix</text></navLabel><content src="xhtml/06_Detailed_content.xhtml#page_ix"/></pageTarget>
+<pageTarget id="page_x" type="normal" value="x"><navLabel><text>x</text></navLabel><content src="xhtml/06_Detailed_content.xhtml#page_x"/></pageTarget>
+<pageTarget id="page_xi" type="normal" value="xi"><navLabel><text>xi</text></navLabel><content src="xhtml/06_Detailed_content.xhtml#page_xi"/></pageTarget>
+<pageTarget id="page_xii" type="normal" value="xii"><navLabel><text>xii</text></navLabel><content src="xhtml/06_Detailed_content.xhtml#page_xii"/></pageTarget>
+<pageTarget id="page_xiii" type="normal" value="xiii"><navLabel><text>xiii</text></navLabel><content src="xhtml/06_Detailed_content.xhtml#page_xiii"/></pageTarget>
+<pageTarget id="page_xiv" type="normal" value="xiv"><navLabel><text>xiv</text></navLabel><content src="xhtml/06_Detailed_content.xhtml#page_xiv"/></pageTarget>
+<pageTarget id="page_xv" type="normal" value="xv"><navLabel><text>xv</text></navLabel><content src="xhtml/07_Foreword.xhtml#page_xv"/></pageTarget>
+<pageTarget id="page_xvi" type="normal" value="xvi"><navLabel><text>xvi</text></navLabel><content src="xhtml/07_Foreword.xhtml#page_xvi"/></pageTarget>
+<pageTarget id="page_xvii" type="normal" value="xvii"><navLabel><text>xvii</text></navLabel><content src="xhtml/08_Preface.xhtml#page_xvii"/></pageTarget>
+<pageTarget id="page_xviii" type="normal" value="xviii"><navLabel><text>xviii</text></navLabel><content src="xhtml/08_Preface.xhtml#page_xviii"/></pageTarget>
+<pageTarget id="page_xix" type="normal" value="xix"><navLabel><text>xix</text></navLabel><content src="xhtml/08_Preface.xhtml#page_xix"/></pageTarget>
+<pageTarget id="page_xx" type="normal" value="xx"><navLabel><text>xx</text></navLabel><content src="xhtml/08_Preface.xhtml#page_xx"/></pageTarget>
+<pageTarget id="page_1" type="normal" value="1"><navLabel><text>1</text></navLabel><content src="xhtml/09_chapter01.xhtml#page_1"/></pageTarget>
+<pageTarget id="page_2" type="normal" value="2"><navLabel><text>2</text></navLabel><content src="xhtml/09_chapter01.xhtml#page_2"/></pageTarget>
+<pageTarget id="page_3" type="normal" value="3"><navLabel><text>3</text></navLabel><content src="xhtml/09_chapter01.xhtml#page_3"/></pageTarget>
+<pageTarget id="page_4" type="normal" value="4"><navLabel><text>4</text></navLabel><content src="xhtml/09_chapter01.xhtml#page_4"/></pageTarget>
+<pageTarget id="page_5" type="normal" value="5"><navLabel><text>5</text></navLabel><content src="xhtml/09_chapter01.xhtml#page_5"/></pageTarget>
+<pageTarget id="page_6" type="normal" value="6"><navLabel><text>6</text></navLabel><content src="xhtml/09_chapter01.xhtml#page_6"/></pageTarget>
+<pageTarget id="page_7" type="normal" value="7"><navLabel><text>7</text></navLabel><content src="xhtml/09_chapter01.xhtml#page_7"/></pageTarget>
+<pageTarget id="page_8" type="normal" value="8"><navLabel><text>8</text></navLabel><content src="xhtml/09_chapter01.xhtml#page_8"/></pageTarget>
+<pageTarget id="page_9" type="normal" value="9"><navLabel><text>9</text></navLabel><content src="xhtml/09_chapter01.xhtml#page_9"/></pageTarget>
+<pageTarget id="page_10" type="normal" value="10"><navLabel><text>10</text></navLabel><content src="xhtml/09_chapter01.xhtml#page_10"/></pageTarget>
+<pageTarget id="page_11" type="normal" value="11"><navLabel><text>11</text></navLabel><content src="xhtml/09_chapter01.xhtml#page_11"/></pageTarget>
+<pageTarget id="page_12" type="normal" value="12"><navLabel><text>12</text></navLabel><content src="xhtml/09_chapter01.xhtml#page_12"/></pageTarget>
+<pageTarget id="page_13" type="normal" value="13"><navLabel><text>13</text></navLabel><content src="xhtml/09_chapter01.xhtml#page_13"/></pageTarget>
+<pageTarget id="page_14" type="normal" value="14"><navLabel><text>14</text></navLabel><content src="xhtml/09_chapter01.xhtml#page_14"/></pageTarget>
+<pageTarget id="page_15" type="normal" value="15"><navLabel><text>15</text></navLabel><content src="xhtml/10_chapter02.xhtml#page_15"/></pageTarget>
+<pageTarget id="page_16" type="normal" value="16"><navLabel><text>16</text></navLabel><content src="xhtml/10_chapter02.xhtml#page_16"/></pageTarget>
+<pageTarget id="page_17" type="normal" value="17"><navLabel><text>17</text></navLabel><content src="xhtml/10_chapter02.xhtml#page_17"/></pageTarget>
+<pageTarget id="page_18" type="normal" value="18"><navLabel><text>18</text></navLabel><content src="xhtml/10_chapter02.xhtml#page_18"/></pageTarget>
+<pageTarget id="page_19" type="normal" value="19"><navLabel><text>19</text></navLabel><content src="xhtml/10_chapter02.xhtml#page_19"/></pageTarget>
+<pageTarget id="page_20" type="normal" value="20"><navLabel><text>20</text></navLabel><content src="xhtml/10_chapter02.xhtml#page_20"/></pageTarget>
+<pageTarget id="page_21" type="normal" value="21"><navLabel><text>21</text></navLabel><content src="xhtml/10_chapter02.xhtml#page_21"/></pageTarget>
+<pageTarget id="page_22" type="normal" value="22"><navLabel><text>22</text></navLabel><content src="xhtml/10_chapter02.xhtml#page_22"/></pageTarget>
+<pageTarget id="page_23" type="normal" value="23"><navLabel><text>23</text></navLabel><content src="xhtml/10_chapter02.xhtml#page_23"/></pageTarget>
+<pageTarget id="page_24" type="normal" value="24"><navLabel><text>24</text></navLabel><content src="xhtml/10_chapter02.xhtml#page_24"/></pageTarget>
+<pageTarget id="page_25" type="normal" value="25"><navLabel><text>25</text></navLabel><content src="xhtml/10_chapter02.xhtml#page_25"/></pageTarget>
+<pageTarget id="page_26" type="normal" value="26"><navLabel><text>26</text></navLabel><content src="xhtml/10_chapter02.xhtml#page_26"/></pageTarget>
+<pageTarget id="page_27" type="normal" value="27"><navLabel><text>27</text></navLabel><content src="xhtml/10_chapter02.xhtml#page_27"/></pageTarget>
+<pageTarget id="page_28" type="normal" value="28"><navLabel><text>28</text></navLabel><content src="xhtml/10_chapter02.xhtml#page_28"/></pageTarget>
+<pageTarget id="page_29" type="normal" value="29"><navLabel><text>29</text></navLabel><content src="xhtml/10_chapter02.xhtml#page_29"/></pageTarget>
+<pageTarget id="page_30" type="normal" value="30"><navLabel><text>30</text></navLabel><content src="xhtml/10_chapter02.xhtml#page_30"/></pageTarget>
+<pageTarget id="page_31" type="normal" value="31"><navLabel><text>31</text></navLabel><content src="xhtml/10_chapter02.xhtml#page_31"/></pageTarget>
+<pageTarget id="page_32" type="normal" value="32"><navLabel><text>32</text></navLabel><content src="xhtml/10_chapter02.xhtml#page_32"/></pageTarget>
+<pageTarget id="page_33" type="normal" value="33"><navLabel><text>33</text></navLabel><content src="xhtml/10_chapter02.xhtml#page_33"/></pageTarget>
+<pageTarget id="page_34" type="normal" value="34"><navLabel><text>34</text></navLabel><content src="xhtml/10_chapter02.xhtml#page_34"/></pageTarget>
+<pageTarget id="page_35" type="normal" value="35"><navLabel><text>35</text></navLabel><content src="xhtml/10_chapter02.xhtml#page_35"/></pageTarget>
+<pageTarget id="page_36" type="normal" value="36"><navLabel><text>36</text></navLabel><content src="xhtml/10_chapter02.xhtml#page_36"/></pageTarget>
+<pageTarget id="page_37" type="normal" value="37"><navLabel><text>37</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_37"/></pageTarget>
+<pageTarget id="page_38" type="normal" value="38"><navLabel><text>38</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_38"/></pageTarget>
+<pageTarget id="page_39" type="normal" value="39"><navLabel><text>39</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_39"/></pageTarget>
+<pageTarget id="page_40" type="normal" value="40"><navLabel><text>40</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_40"/></pageTarget>
+<pageTarget id="page_41" type="normal" value="41"><navLabel><text>41</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_41"/></pageTarget>
+<pageTarget id="page_42" type="normal" value="42"><navLabel><text>42</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_42"/></pageTarget>
+<pageTarget id="page_43" type="normal" value="43"><navLabel><text>43</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_43"/></pageTarget>
+<pageTarget id="page_44" type="normal" value="44"><navLabel><text>44</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_44"/></pageTarget>
+<pageTarget id="page_45" type="normal" value="45"><navLabel><text>45</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_45"/></pageTarget>
+<pageTarget id="page_46" type="normal" value="46"><navLabel><text>46</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_46"/></pageTarget>
+<pageTarget id="page_47" type="normal" value="47"><navLabel><text>47</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_47"/></pageTarget>
+<pageTarget id="page_48" type="normal" value="48"><navLabel><text>48</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_48"/></pageTarget>
+<pageTarget id="page_49" type="normal" value="49"><navLabel><text>49</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_49"/></pageTarget>
+<pageTarget id="page_50" type="normal" value="50"><navLabel><text>50</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_50"/></pageTarget>
+<pageTarget id="page_51" type="normal" value="51"><navLabel><text>51</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_51"/></pageTarget>
+<pageTarget id="page_52" type="normal" value="52"><navLabel><text>52</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_52"/></pageTarget>
+<pageTarget id="page_53" type="normal" value="53"><navLabel><text>53</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_53"/></pageTarget>
+<pageTarget id="page_54" type="normal" value="54"><navLabel><text>54</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_54"/></pageTarget>
+<pageTarget id="page_55" type="normal" value="55"><navLabel><text>55</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_55"/></pageTarget>
+<pageTarget id="page_56" type="normal" value="56"><navLabel><text>56</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_56"/></pageTarget>
+<pageTarget id="page_57" type="normal" value="57"><navLabel><text>57</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_57"/></pageTarget>
+<pageTarget id="page_58" type="normal" value="58"><navLabel><text>58</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_58"/></pageTarget>
+<pageTarget id="page_59" type="normal" value="59"><navLabel><text>59</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_59"/></pageTarget>
+<pageTarget id="page_60" type="normal" value="60"><navLabel><text>60</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_60"/></pageTarget>
+<pageTarget id="page_61" type="normal" value="61"><navLabel><text>61</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_61"/></pageTarget>
+<pageTarget id="page_62" type="normal" value="62"><navLabel><text>62</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_62"/></pageTarget>
+<pageTarget id="page_63" type="normal" value="63"><navLabel><text>63</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_63"/></pageTarget>
+<pageTarget id="page_64" type="normal" value="64"><navLabel><text>64</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_64"/></pageTarget>
+<pageTarget id="page_65" type="normal" value="65"><navLabel><text>65</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_65"/></pageTarget>
+<pageTarget id="page_66" type="normal" value="66"><navLabel><text>66</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_66"/></pageTarget>
+<pageTarget id="page_67" type="normal" value="67"><navLabel><text>67</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_67"/></pageTarget>
+<pageTarget id="page_68" type="normal" value="68"><navLabel><text>68</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_68"/></pageTarget>
+<pageTarget id="page_69" type="normal" value="69"><navLabel><text>69</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_69"/></pageTarget>
+<pageTarget id="page_70" type="normal" value="70"><navLabel><text>70</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_70"/></pageTarget>
+<pageTarget id="page_71" type="normal" value="71"><navLabel><text>71</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_71"/></pageTarget>
+<pageTarget id="page_72" type="normal" value="72"><navLabel><text>72</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_72"/></pageTarget>
+<pageTarget id="page_73" type="normal" value="73"><navLabel><text>73</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_73"/></pageTarget>
+<pageTarget id="page_74" type="normal" value="74"><navLabel><text>74</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_74"/></pageTarget>
+<pageTarget id="page_75" type="normal" value="75"><navLabel><text>75</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_75"/></pageTarget>
+<pageTarget id="page_76" type="normal" value="76"><navLabel><text>76</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_76"/></pageTarget>
+<pageTarget id="page_77" type="normal" value="77"><navLabel><text>77</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_77"/></pageTarget>
+<pageTarget id="page_78" type="normal" value="78"><navLabel><text>78</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_78"/></pageTarget>
+<pageTarget id="page_79" type="normal" value="79"><navLabel><text>79</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_79"/></pageTarget>
+<pageTarget id="page_80" type="normal" value="80"><navLabel><text>80</text></navLabel><content src="xhtml/11_chapter03.xhtml#page_80"/></pageTarget>
+<pageTarget id="page_81" type="normal" value="81"><navLabel><text>81</text></navLabel><content src="xhtml/12_chapter04.xhtml#page_81"/></pageTarget>
+<pageTarget id="page_82" type="normal" value="82"><navLabel><text>82</text></navLabel><content src="xhtml/12_chapter04.xhtml#page_82"/></pageTarget>
+<pageTarget id="page_83" type="normal" value="83"><navLabel><text>83</text></navLabel><content src="xhtml/12_chapter04.xhtml#page_83"/></pageTarget>
+<pageTarget id="page_84" type="normal" value="84"><navLabel><text>84</text></navLabel><content src="xhtml/12_chapter04.xhtml#page_84"/></pageTarget>
+<pageTarget id="page_85" type="normal" value="85"><navLabel><text>85</text></navLabel><content src="xhtml/12_chapter04.xhtml#page_85"/></pageTarget>
+<pageTarget id="page_86" type="normal" value="86"><navLabel><text>86</text></navLabel><content src="xhtml/12_chapter04.xhtml#page_86"/></pageTarget>
+<pageTarget id="page_87" type="normal" value="87"><navLabel><text>87</text></navLabel><content src="xhtml/12_chapter04.xhtml#page_87"/></pageTarget>
+<pageTarget id="page_88" type="normal" value="88"><navLabel><text>88</text></navLabel><content src="xhtml/12_chapter04.xhtml#page_88"/></pageTarget>
+<pageTarget id="page_89" type="normal" value="89"><navLabel><text>89</text></navLabel><content src="xhtml/12_chapter04.xhtml#page_89"/></pageTarget>
+<pageTarget id="page_90" type="normal" value="90"><navLabel><text>90</text></navLabel><content src="xhtml/12_chapter04.xhtml#page_90"/></pageTarget>
+<pageTarget id="page_91" type="normal" value="91"><navLabel><text>91</text></navLabel><content src="xhtml/12_chapter04.xhtml#page_91"/></pageTarget>
+<pageTarget id="page_92" type="normal" value="92"><navLabel><text>92</text></navLabel><content src="xhtml/12_chapter04.xhtml#page_92"/></pageTarget>
+<pageTarget id="page_93" type="normal" value="93"><navLabel><text>93</text></navLabel><content src="xhtml/12_chapter04.xhtml#page_93"/></pageTarget>
+<pageTarget id="page_94" type="normal" value="94"><navLabel><text>94</text></navLabel><content src="xhtml/12_chapter04.xhtml#page_94"/></pageTarget>
+<pageTarget id="page_95" type="normal" value="95"><navLabel><text>95</text></navLabel><content src="xhtml/12_chapter04.xhtml#page_95"/></pageTarget>
+<pageTarget id="page_96" type="normal" value="96"><navLabel><text>96</text></navLabel><content src="xhtml/12_chapter04.xhtml#page_96"/></pageTarget>
+<pageTarget id="page_97" type="normal" value="97"><navLabel><text>97</text></navLabel><content src="xhtml/12_chapter04.xhtml#page_97"/></pageTarget>
+<pageTarget id="page_98" type="normal" value="98"><navLabel><text>98</text></navLabel><content src="xhtml/12_chapter04.xhtml#page_98"/></pageTarget>
+<pageTarget id="page_99" type="normal" value="99"><navLabel><text>99</text></navLabel><content src="xhtml/12_chapter04.xhtml#page_99"/></pageTarget>
+<pageTarget id="page_100" type="normal" value="100"><navLabel><text>100</text></navLabel><content src="xhtml/12_chapter04.xhtml#page_100"/></pageTarget>
+<pageTarget id="page_101" type="normal" value="101"><navLabel><text>101</text></navLabel><content src="xhtml/12_chapter04.xhtml#page_101"/></pageTarget>
+<pageTarget id="page_102" type="normal" value="102"><navLabel><text>102</text></navLabel><content src="xhtml/12_chapter04.xhtml#page_102"/></pageTarget>
+<pageTarget id="page_103" type="normal" value="103"><navLabel><text>103</text></navLabel><content src="xhtml/12_chapter04.xhtml#page_103"/></pageTarget>
+<pageTarget id="page_104" type="normal" value="104"><navLabel><text>104</text></navLabel><content src="xhtml/12_chapter04.xhtml#page_104"/></pageTarget>
+<pageTarget id="page_105" type="normal" value="105"><navLabel><text>105</text></navLabel><content src="xhtml/12_chapter04.xhtml#page_105"/></pageTarget>
+<pageTarget id="page_106" type="normal" value="106"><navLabel><text>106</text></navLabel><content src="xhtml/12_chapter04.xhtml#page_106"/></pageTarget>
+<pageTarget id="page_107" type="normal" value="107"><navLabel><text>107</text></navLabel><content src="xhtml/12_chapter04.xhtml#page_107"/></pageTarget>
+<pageTarget id="page_108" type="normal" value="108"><navLabel><text>108</text></navLabel><content src="xhtml/12_chapter04.xhtml#page_108"/></pageTarget>
+<pageTarget id="page_109" type="normal" value="109"><navLabel><text>109</text></navLabel><content src="xhtml/12_chapter04.xhtml#page_109"/></pageTarget>
+<pageTarget id="page_110" type="normal" value="110"><navLabel><text>110</text></navLabel><content src="xhtml/12_chapter04.xhtml#page_110"/></pageTarget>
+<pageTarget id="page_111" type="normal" value="111"><navLabel><text>111</text></navLabel><content src="xhtml/12_chapter04.xhtml#page_111"/></pageTarget>
+<pageTarget id="page_112" type="normal" value="112"><navLabel><text>112</text></navLabel><content src="xhtml/12_chapter04.xhtml#page_112"/></pageTarget>
+<pageTarget id="page_113" type="normal" value="113"><navLabel><text>113</text></navLabel><content src="xhtml/12_chapter04.xhtml#page_113"/></pageTarget>
+<pageTarget id="page_114" type="normal" value="114"><navLabel><text>114</text></navLabel><content src="xhtml/12_chapter04.xhtml#page_114"/></pageTarget>
+<pageTarget id="page_115" type="normal" value="115"><navLabel><text>115</text></navLabel><content src="xhtml/12_chapter04.xhtml#page_115"/></pageTarget>
+<pageTarget id="page_116" type="normal" value="116"><navLabel><text>116</text></navLabel><content src="xhtml/12_chapter04.xhtml#page_116"/></pageTarget>
+<pageTarget id="page_117" type="normal" value="117"><navLabel><text>117</text></navLabel><content src="xhtml/12_chapter04.xhtml#page_117"/></pageTarget>
+<pageTarget id="page_118" type="normal" value="118"><navLabel><text>118</text></navLabel><content src="xhtml/12_chapter04.xhtml#page_118"/></pageTarget>
+<pageTarget id="page_119" type="normal" value="119"><navLabel><text>119</text></navLabel><content src="xhtml/12_chapter04.xhtml#page_119"/></pageTarget>
+<pageTarget id="page_120" type="normal" value="120"><navLabel><text>120</text></navLabel><content src="xhtml/12_chapter04.xhtml#page_120"/></pageTarget>
+<pageTarget id="page_121" type="normal" value="121"><navLabel><text>121</text></navLabel><content src="xhtml/13_chapter05.xhtml#page_121"/></pageTarget>
+<pageTarget id="page_122" type="normal" value="122"><navLabel><text>122</text></navLabel><content src="xhtml/13_chapter05.xhtml#page_122"/></pageTarget>
+<pageTarget id="page_123" type="normal" value="123"><navLabel><text>123</text></navLabel><content src="xhtml/13_chapter05.xhtml#page_123"/></pageTarget>
+<pageTarget id="page_124" type="normal" value="124"><navLabel><text>124</text></navLabel><content src="xhtml/13_chapter05.xhtml#page_124"/></pageTarget>
+<pageTarget id="page_125" type="normal" value="125"><navLabel><text>125</text></navLabel><content src="xhtml/13_chapter05.xhtml#page_125"/></pageTarget>
+<pageTarget id="page_126" type="normal" value="126"><navLabel><text>126</text></navLabel><content src="xhtml/13_chapter05.xhtml#page_126"/></pageTarget>
+<pageTarget id="page_127" type="normal" value="127"><navLabel><text>127</text></navLabel><content src="xhtml/13_chapter05.xhtml#page_127"/></pageTarget>
+<pageTarget id="page_128" type="normal" value="128"><navLabel><text>128</text></navLabel><content src="xhtml/13_chapter05.xhtml#page_128"/></pageTarget>
+<pageTarget id="page_129" type="normal" value="129"><navLabel><text>129</text></navLabel><content src="xhtml/13_chapter05.xhtml#page_129"/></pageTarget>
+<pageTarget id="page_130" type="normal" value="130"><navLabel><text>130</text></navLabel><content src="xhtml/13_chapter05.xhtml#page_130"/></pageTarget>
+<pageTarget id="page_131" type="normal" value="131"><navLabel><text>131</text></navLabel><content src="xhtml/13_chapter05.xhtml#page_131"/></pageTarget>
+<pageTarget id="page_132" type="normal" value="132"><navLabel><text>132</text></navLabel><content src="xhtml/13_chapter05.xhtml#page_132"/></pageTarget>
+<pageTarget id="page_133" type="normal" value="133"><navLabel><text>133</text></navLabel><content src="xhtml/13_chapter05.xhtml#page_133"/></pageTarget>
+<pageTarget id="page_134" type="normal" value="134"><navLabel><text>134</text></navLabel><content src="xhtml/13_chapter05.xhtml#page_134"/></pageTarget>
+<pageTarget id="page_135" type="normal" value="135"><navLabel><text>135</text></navLabel><content src="xhtml/13_chapter05.xhtml#page_135"/></pageTarget>
+<pageTarget id="page_136" type="normal" value="136"><navLabel><text>136</text></navLabel><content src="xhtml/13_chapter05.xhtml#page_136"/></pageTarget>
+<pageTarget id="page_137" type="normal" value="137"><navLabel><text>137</text></navLabel><content src="xhtml/13_chapter05.xhtml#page_137"/></pageTarget>
+<pageTarget id="page_138" type="normal" value="138"><navLabel><text>138</text></navLabel><content src="xhtml/13_chapter05.xhtml#page_138"/></pageTarget>
+<pageTarget id="page_139" type="normal" value="139"><navLabel><text>139</text></navLabel><content src="xhtml/13_chapter05.xhtml#page_139"/></pageTarget>
+<pageTarget id="page_140" type="normal" value="140"><navLabel><text>140</text></navLabel><content src="xhtml/13_chapter05.xhtml#page_140"/></pageTarget>
+<pageTarget id="page_141" type="normal" value="141"><navLabel><text>141</text></navLabel><content src="xhtml/13_chapter05.xhtml#page_141"/></pageTarget>
+<pageTarget id="page_142" type="normal" value="142"><navLabel><text>142</text></navLabel><content src="xhtml/13_chapter05.xhtml#page_142"/></pageTarget>
+<pageTarget id="page_143" type="normal" value="143"><navLabel><text>143</text></navLabel><content src="xhtml/13_chapter05.xhtml#page_143"/></pageTarget>
+<pageTarget id="page_144" type="normal" value="144"><navLabel><text>144</text></navLabel><content src="xhtml/13_chapter05.xhtml#page_144"/></pageTarget>
+<pageTarget id="page_145" type="normal" value="145"><navLabel><text>145</text></navLabel><content src="xhtml/13_chapter05.xhtml#page_145"/></pageTarget>
+<pageTarget id="page_146" type="normal" value="146"><navLabel><text>146</text></navLabel><content src="xhtml/13_chapter05.xhtml#page_146"/></pageTarget>
+<pageTarget id="page_147" type="normal" value="147"><navLabel><text>147</text></navLabel><content src="xhtml/14_chapter06.xhtml#page_147"/></pageTarget>
+<pageTarget id="page_148" type="normal" value="148"><navLabel><text>148</text></navLabel><content src="xhtml/14_chapter06.xhtml#page_148"/></pageTarget>
+<pageTarget id="page_149" type="normal" value="149"><navLabel><text>149</text></navLabel><content src="xhtml/14_chapter06.xhtml#page_149"/></pageTarget>
+<pageTarget id="page_150" type="normal" value="150"><navLabel><text>150</text></navLabel><content src="xhtml/14_chapter06.xhtml#page_150"/></pageTarget>
+<pageTarget id="page_151" type="normal" value="151"><navLabel><text>151</text></navLabel><content src="xhtml/14_chapter06.xhtml#page_151"/></pageTarget>
+<pageTarget id="page_152" type="normal" value="152"><navLabel><text>152</text></navLabel><content src="xhtml/14_chapter06.xhtml#page_152"/></pageTarget>
+<pageTarget id="page_153" type="normal" value="153"><navLabel><text>153</text></navLabel><content src="xhtml/14_chapter06.xhtml#page_153"/></pageTarget>
+<pageTarget id="page_154" type="normal" value="154"><navLabel><text>154</text></navLabel><content src="xhtml/14_chapter06.xhtml#page_154"/></pageTarget>
+<pageTarget id="page_155" type="normal" value="155"><navLabel><text>155</text></navLabel><content src="xhtml/14_chapter06.xhtml#page_155"/></pageTarget>
+<pageTarget id="page_156" type="normal" value="156"><navLabel><text>156</text></navLabel><content src="xhtml/14_chapter06.xhtml#page_156"/></pageTarget>
+<pageTarget id="page_157" type="normal" value="157"><navLabel><text>157</text></navLabel><content src="xhtml/14_chapter06.xhtml#page_157"/></pageTarget>
+<pageTarget id="page_158" type="normal" value="158"><navLabel><text>158</text></navLabel><content src="xhtml/14_chapter06.xhtml#page_158"/></pageTarget>
+<pageTarget id="page_159" type="normal" value="159"><navLabel><text>159</text></navLabel><content src="xhtml/14_chapter06.xhtml#page_159"/></pageTarget>
+<pageTarget id="page_160" type="normal" value="160"><navLabel><text>160</text></navLabel><content src="xhtml/14_chapter06.xhtml#page_160"/></pageTarget>
+<pageTarget id="page_161" type="normal" value="161"><navLabel><text>161</text></navLabel><content src="xhtml/14_chapter06.xhtml#page_161"/></pageTarget>
+<pageTarget id="page_162" type="normal" value="162"><navLabel><text>162</text></navLabel><content src="xhtml/14_chapter06.xhtml#page_162"/></pageTarget>
+<pageTarget id="page_163" type="normal" value="163"><navLabel><text>163</text></navLabel><content src="xhtml/14_chapter06.xhtml#page_163"/></pageTarget>
+<pageTarget id="page_164" type="normal" value="164"><navLabel><text>164</text></navLabel><content src="xhtml/14_chapter06.xhtml#page_164"/></pageTarget>
+<pageTarget id="page_165" type="normal" value="165"><navLabel><text>165</text></navLabel><content src="xhtml/14_chapter06.xhtml#page_165"/></pageTarget>
+<pageTarget id="page_166" type="normal" value="166"><navLabel><text>166</text></navLabel><content src="xhtml/14_chapter06.xhtml#page_166"/></pageTarget>
+<pageTarget id="page_167" type="normal" value="167"><navLabel><text>167</text></navLabel><content src="xhtml/14_chapter06.xhtml#page_167"/></pageTarget>
+<pageTarget id="page_168" type="normal" value="168"><navLabel><text>168</text></navLabel><content src="xhtml/14_chapter06.xhtml#page_168"/></pageTarget>
+<pageTarget id="page_169" type="normal" value="169"><navLabel><text>169</text></navLabel><content src="xhtml/14_chapter06.xhtml#page_169"/></pageTarget>
+<pageTarget id="page_170" type="normal" value="170"><navLabel><text>170</text></navLabel><content src="xhtml/14_chapter06.xhtml#page_170"/></pageTarget>
+<pageTarget id="page_171" type="normal" value="171"><navLabel><text>171</text></navLabel><content src="xhtml/14_chapter06.xhtml#page_171"/></pageTarget>
+<pageTarget id="page_172" type="normal" value="172"><navLabel><text>172</text></navLabel><content src="xhtml/14_chapter06.xhtml#page_172"/></pageTarget>
+<pageTarget id="page_173" type="normal" value="173"><navLabel><text>173</text></navLabel><content src="xhtml/14_chapter06.xhtml#page_173"/></pageTarget>
+<pageTarget id="page_174" type="normal" value="174"><navLabel><text>174</text></navLabel><content src="xhtml/14_chapter06.xhtml#page_174"/></pageTarget>
+<pageTarget id="page_175" type="normal" value="175"><navLabel><text>175</text></navLabel><content src="xhtml/14_chapter06.xhtml#page_175"/></pageTarget>
+<pageTarget id="page_176" type="normal" value="176"><navLabel><text>176</text></navLabel><content src="xhtml/14_chapter06.xhtml#page_176"/></pageTarget>
+<pageTarget id="page_177" type="normal" value="177"><navLabel><text>177</text></navLabel><content src="xhtml/14_chapter06.xhtml#page_177"/></pageTarget>
+<pageTarget id="page_178" type="normal" value="178"><navLabel><text>178</text></navLabel><content src="xhtml/14_chapter06.xhtml#page_178"/></pageTarget>
+<pageTarget id="page_179" type="normal" value="179"><navLabel><text>179</text></navLabel><content src="xhtml/15_chapter07.xhtml#page_179"/></pageTarget>
+<pageTarget id="page_180" type="normal" value="180"><navLabel><text>180</text></navLabel><content src="xhtml/15_chapter07.xhtml#page_180"/></pageTarget>
+<pageTarget id="page_181" type="normal" value="181"><navLabel><text>181</text></navLabel><content src="xhtml/15_chapter07.xhtml#page_181"/></pageTarget>
+<pageTarget id="page_182" type="normal" value="182"><navLabel><text>182</text></navLabel><content src="xhtml/15_chapter07.xhtml#page_182"/></pageTarget>
+<pageTarget id="page_183" type="normal" value="183"><navLabel><text>183</text></navLabel><content src="xhtml/15_chapter07.xhtml#page_183"/></pageTarget>
+<pageTarget id="page_184" type="normal" value="184"><navLabel><text>184</text></navLabel><content src="xhtml/15_chapter07.xhtml#page_184"/></pageTarget>
+<pageTarget id="page_185" type="normal" value="185"><navLabel><text>185</text></navLabel><content src="xhtml/15_chapter07.xhtml#page_185"/></pageTarget>
+<pageTarget id="page_186" type="normal" value="186"><navLabel><text>186</text></navLabel><content src="xhtml/15_chapter07.xhtml#page_186"/></pageTarget>
+<pageTarget id="page_187" type="normal" value="187"><navLabel><text>187</text></navLabel><content src="xhtml/15_chapter07.xhtml#page_187"/></pageTarget>
+<pageTarget id="page_188" type="normal" value="188"><navLabel><text>188</text></navLabel><content src="xhtml/15_chapter07.xhtml#page_188"/></pageTarget>
+<pageTarget id="page_189" type="normal" value="189"><navLabel><text>189</text></navLabel><content src="xhtml/15_chapter07.xhtml#page_189"/></pageTarget>
+<pageTarget id="page_190" type="normal" value="190"><navLabel><text>190</text></navLabel><content src="xhtml/15_chapter07.xhtml#page_190"/></pageTarget>
+<pageTarget id="page_191" type="normal" value="191"><navLabel><text>191</text></navLabel><content src="xhtml/15_chapter07.xhtml#page_191"/></pageTarget>
+<pageTarget id="page_192" type="normal" value="192"><navLabel><text>192</text></navLabel><content src="xhtml/15_chapter07.xhtml#page_192"/></pageTarget>
+<pageTarget id="page_193" type="normal" value="193"><navLabel><text>193</text></navLabel><content src="xhtml/15_chapter07.xhtml#page_193"/></pageTarget>
+<pageTarget id="page_194" type="normal" value="194"><navLabel><text>194</text></navLabel><content src="xhtml/15_chapter07.xhtml#page_194"/></pageTarget>
+<pageTarget id="page_195" type="normal" value="195"><navLabel><text>195</text></navLabel><content src="xhtml/15_chapter07.xhtml#page_195"/></pageTarget>
+<pageTarget id="page_196" type="normal" value="196"><navLabel><text>196</text></navLabel><content src="xhtml/15_chapter07.xhtml#page_196"/></pageTarget>
+<pageTarget id="page_197" type="normal" value="197"><navLabel><text>197</text></navLabel><content src="xhtml/16_chapter08.xhtml#page_197"/></pageTarget>
+<pageTarget id="page_198" type="normal" value="198"><navLabel><text>198</text></navLabel><content src="xhtml/16_chapter08.xhtml#page_198"/></pageTarget>
+<pageTarget id="page_199" type="normal" value="199"><navLabel><text>199</text></navLabel><content src="xhtml/16_chapter08.xhtml#page_199"/></pageTarget>
+<pageTarget id="page_200" type="normal" value="200"><navLabel><text>200</text></navLabel><content src="xhtml/16_chapter08.xhtml#page_200"/></pageTarget>
+<pageTarget id="page_201" type="normal" value="201"><navLabel><text>201</text></navLabel><content src="xhtml/16_chapter08.xhtml#page_201"/></pageTarget>
+<pageTarget id="page_202" type="normal" value="202"><navLabel><text>202</text></navLabel><content src="xhtml/16_chapter08.xhtml#page_202"/></pageTarget>
+<pageTarget id="page_203" type="normal" value="203"><navLabel><text>203</text></navLabel><content src="xhtml/16_chapter08.xhtml#page_203"/></pageTarget>
+<pageTarget id="page_204" type="normal" value="204"><navLabel><text>204</text></navLabel><content src="xhtml/16_chapter08.xhtml#page_204"/></pageTarget>
+<pageTarget id="page_205" type="normal" value="205"><navLabel><text>205</text></navLabel><content src="xhtml/16_chapter08.xhtml#page_205"/></pageTarget>
+<pageTarget id="page_206" type="normal" value="206"><navLabel><text>206</text></navLabel><content src="xhtml/16_chapter08.xhtml#page_206"/></pageTarget>
+<pageTarget id="page_207" type="normal" value="207"><navLabel><text>207</text></navLabel><content src="xhtml/16_chapter08.xhtml#page_207"/></pageTarget>
+<pageTarget id="page_208" type="normal" value="208"><navLabel><text>208</text></navLabel><content src="xhtml/16_chapter08.xhtml#page_208"/></pageTarget>
+<pageTarget id="page_209" type="normal" value="209"><navLabel><text>209</text></navLabel><content src="xhtml/16_chapter08.xhtml#page_209"/></pageTarget>
+<pageTarget id="page_210" type="normal" value="210"><navLabel><text>210</text></navLabel><content src="xhtml/16_chapter08.xhtml#page_210"/></pageTarget>
+<pageTarget id="page_211" type="normal" value="211"><navLabel><text>211</text></navLabel><content src="xhtml/16_chapter08.xhtml#page_211"/></pageTarget>
+<pageTarget id="page_212" type="normal" value="212"><navLabel><text>212</text></navLabel><content src="xhtml/16_chapter08.xhtml#page_212"/></pageTarget>
+<pageTarget id="page_213" type="normal" value="213"><navLabel><text>213</text></navLabel><content src="xhtml/16_chapter08.xhtml#page_213"/></pageTarget>
+<pageTarget id="page_214" type="normal" value="214"><navLabel><text>214</text></navLabel><content src="xhtml/16_chapter08.xhtml#page_214"/></pageTarget>
+<pageTarget id="page_215" type="normal" value="215"><navLabel><text>215</text></navLabel><content src="xhtml/16_chapter08.xhtml#page_215"/></pageTarget>
+<pageTarget id="page_216" type="normal" value="216"><navLabel><text>216</text></navLabel><content src="xhtml/16_chapter08.xhtml#page_216"/></pageTarget>
+<pageTarget id="page_217" type="normal" value="217"><navLabel><text>217</text></navLabel><content src="xhtml/16_chapter08.xhtml#page_217"/></pageTarget>
+<pageTarget id="page_218" type="normal" value="218"><navLabel><text>218</text></navLabel><content src="xhtml/16_chapter08.xhtml#page_218"/></pageTarget>
+<pageTarget id="page_219" type="normal" value="219"><navLabel><text>219</text></navLabel><content src="xhtml/16_chapter08.xhtml#page_219"/></pageTarget>
+<pageTarget id="page_220" type="normal" value="220"><navLabel><text>220</text></navLabel><content src="xhtml/16_chapter08.xhtml#page_220"/></pageTarget>
+<pageTarget id="page_221" type="normal" value="221"><navLabel><text>221</text></navLabel><content src="xhtml/16_chapter08.xhtml#page_221"/></pageTarget>
+<pageTarget id="page_222" type="normal" value="222"><navLabel><text>222</text></navLabel><content src="xhtml/16_chapter08.xhtml#page_222"/></pageTarget>
+<pageTarget id="page_223" type="normal" value="223"><navLabel><text>223</text></navLabel><content src="xhtml/16_chapter08.xhtml#page_223"/></pageTarget>
+<pageTarget id="page_224" type="normal" value="224"><navLabel><text>224</text></navLabel><content src="xhtml/16_chapter08.xhtml#page_224"/></pageTarget>
+<pageTarget id="page_225" type="normal" value="225"><navLabel><text>225</text></navLabel><content src="xhtml/16_chapter08.xhtml#page_225"/></pageTarget>
+<pageTarget id="page_226" type="normal" value="226"><navLabel><text>226</text></navLabel><content src="xhtml/16_chapter08.xhtml#page_226"/></pageTarget>
+<pageTarget id="page_227" type="normal" value="227"><navLabel><text>227</text></navLabel><content src="xhtml/16_chapter08.xhtml#page_227"/></pageTarget>
+<pageTarget id="page_228" type="normal" value="228"><navLabel><text>228</text></navLabel><content src="xhtml/16_chapter08.xhtml#page_228"/></pageTarget>
+<pageTarget id="page_229" type="normal" value="229"><navLabel><text>229</text></navLabel><content src="xhtml/16_chapter08.xhtml#page_229"/></pageTarget>
+<pageTarget id="page_230" type="normal" value="230"><navLabel><text>230</text></navLabel><content src="xhtml/16_chapter08.xhtml#page_230"/></pageTarget>
+<pageTarget id="page_231" type="normal" value="231"><navLabel><text>231</text></navLabel><content src="xhtml/17_chapter09.xhtml#page_231"/></pageTarget>
+<pageTarget id="page_232" type="normal" value="232"><navLabel><text>232</text></navLabel><content src="xhtml/17_chapter09.xhtml#page_232"/></pageTarget>
+<pageTarget id="page_233" type="normal" value="233"><navLabel><text>233</text></navLabel><content src="xhtml/17_chapter09.xhtml#page_233"/></pageTarget>
+<pageTarget id="page_234" type="normal" value="234"><navLabel><text>234</text></navLabel><content src="xhtml/17_chapter09.xhtml#page_234"/></pageTarget>
+<pageTarget id="page_235" type="normal" value="235"><navLabel><text>235</text></navLabel><content src="xhtml/17_chapter09.xhtml#page_235"/></pageTarget>
+<pageTarget id="page_236" type="normal" value="236"><navLabel><text>236</text></navLabel><content src="xhtml/17_chapter09.xhtml#page_236"/></pageTarget>
+<pageTarget id="page_237" type="normal" value="237"><navLabel><text>237</text></navLabel><content src="xhtml/17_chapter09.xhtml#page_237"/></pageTarget>
+<pageTarget id="page_238" type="normal" value="238"><navLabel><text>238</text></navLabel><content src="xhtml/17_chapter09.xhtml#page_238"/></pageTarget>
+<pageTarget id="page_239" type="normal" value="239"><navLabel><text>239</text></navLabel><content src="xhtml/17_chapter09.xhtml#page_239"/></pageTarget>
+<pageTarget id="page_240" type="normal" value="240"><navLabel><text>240</text></navLabel><content src="xhtml/17_chapter09.xhtml#page_240"/></pageTarget>
+<pageTarget id="page_241" type="normal" value="241"><navLabel><text>241</text></navLabel><content src="xhtml/17_chapter09.xhtml#page_241"/></pageTarget>
+<pageTarget id="page_242" type="normal" value="242"><navLabel><text>242</text></navLabel><content src="xhtml/17_chapter09.xhtml#page_242"/></pageTarget>
+<pageTarget id="page_243" type="normal" value="243"><navLabel><text>243</text></navLabel><content src="xhtml/17_chapter09.xhtml#page_243"/></pageTarget>
+<pageTarget id="page_244" type="normal" value="244"><navLabel><text>244</text></navLabel><content src="xhtml/17_chapter09.xhtml#page_244"/></pageTarget>
+<pageTarget id="page_245" type="normal" value="245"><navLabel><text>245</text></navLabel><content src="xhtml/17_chapter09.xhtml#page_245"/></pageTarget>
+<pageTarget id="page_246" type="normal" value="246"><navLabel><text>246</text></navLabel><content src="xhtml/17_chapter09.xhtml#page_246"/></pageTarget>
+<pageTarget id="page_247" type="normal" value="247"><navLabel><text>247</text></navLabel><content src="xhtml/17_chapter09.xhtml#page_247"/></pageTarget>
+<pageTarget id="page_248" type="normal" value="248"><navLabel><text>248</text></navLabel><content src="xhtml/17_chapter09.xhtml#page_248"/></pageTarget>
+<pageTarget id="page_249" type="normal" value="249"><navLabel><text>249</text></navLabel><content src="xhtml/17_chapter09.xhtml#page_249"/></pageTarget>
+<pageTarget id="page_250" type="normal" value="250"><navLabel><text>250</text></navLabel><content src="xhtml/17_chapter09.xhtml#page_250"/></pageTarget>
+<pageTarget id="page_251" type="normal" value="251"><navLabel><text>251</text></navLabel><content src="xhtml/17_chapter09.xhtml#page_251"/></pageTarget>
+<pageTarget id="page_252" type="normal" value="252"><navLabel><text>252</text></navLabel><content src="xhtml/17_chapter09.xhtml#page_252"/></pageTarget>
+<pageTarget id="page_253" type="normal" value="253"><navLabel><text>253</text></navLabel><content src="xhtml/17_chapter09.xhtml#page_253"/></pageTarget>
+<pageTarget id="page_254" type="normal" value="254"><navLabel><text>254</text></navLabel><content src="xhtml/17_chapter09.xhtml#page_254"/></pageTarget>
+<pageTarget id="page_255" type="normal" value="255"><navLabel><text>255</text></navLabel><content src="xhtml/18_chapter10.xhtml#page_255"/></pageTarget>
+<pageTarget id="page_256" type="normal" value="256"><navLabel><text>256</text></navLabel><content src="xhtml/18_chapter10.xhtml#page_256"/></pageTarget>
+<pageTarget id="page_257" type="normal" value="257"><navLabel><text>257</text></navLabel><content src="xhtml/18_chapter10.xhtml#page_257"/></pageTarget>
+<pageTarget id="page_258" type="normal" value="258"><navLabel><text>258</text></navLabel><content src="xhtml/18_chapter10.xhtml#page_258"/></pageTarget>
+<pageTarget id="page_259" type="normal" value="259"><navLabel><text>259</text></navLabel><content src="xhtml/18_chapter10.xhtml#page_259"/></pageTarget>
+<pageTarget id="page_260" type="normal" value="260"><navLabel><text>260</text></navLabel><content src="xhtml/18_chapter10.xhtml#page_260"/></pageTarget>
+<pageTarget id="page_261" type="normal" value="261"><navLabel><text>261</text></navLabel><content src="xhtml/18_chapter10.xhtml#page_261"/></pageTarget>
+<pageTarget id="page_262" type="normal" value="262"><navLabel><text>262</text></navLabel><content src="xhtml/18_chapter10.xhtml#page_262"/></pageTarget>
+<pageTarget id="page_263" type="normal" value="263"><navLabel><text>263</text></navLabel><content src="xhtml/18_chapter10.xhtml#page_263"/></pageTarget>
+<pageTarget id="page_264" type="normal" value="264"><navLabel><text>264</text></navLabel><content src="xhtml/18_chapter10.xhtml#page_264"/></pageTarget>
+<pageTarget id="page_265" type="normal" value="265"><navLabel><text>265</text></navLabel><content src="xhtml/18_chapter10.xhtml#page_265"/></pageTarget>
+<pageTarget id="page_266" type="normal" value="266"><navLabel><text>266</text></navLabel><content src="xhtml/18_chapter10.xhtml#page_266"/></pageTarget>
+<pageTarget id="page_267" type="normal" value="267"><navLabel><text>267</text></navLabel><content src="xhtml/18_chapter10.xhtml#page_267"/></pageTarget>
+<pageTarget id="page_268" type="normal" value="268"><navLabel><text>268</text></navLabel><content src="xhtml/18_chapter10.xhtml#page_268"/></pageTarget>
+<pageTarget id="page_269" type="normal" value="269"><navLabel><text>269</text></navLabel><content src="xhtml/18_chapter10.xhtml#page_269"/></pageTarget>
+<pageTarget id="page_270" type="normal" value="270"><navLabel><text>270</text></navLabel><content src="xhtml/18_chapter10.xhtml#page_270"/></pageTarget>
+<pageTarget id="page_271" type="normal" value="271"><navLabel><text>271</text></navLabel><content src="xhtml/18_chapter10.xhtml#page_271"/></pageTarget>
+<pageTarget id="page_272" type="normal" value="272"><navLabel><text>272</text></navLabel><content src="xhtml/18_chapter10.xhtml#page_272"/></pageTarget>
+<pageTarget id="page_273" type="normal" value="273"><navLabel><text>273</text></navLabel><content src="xhtml/18_chapter10.xhtml#page_273"/></pageTarget>
+<pageTarget id="page_274" type="normal" value="274"><navLabel><text>274</text></navLabel><content src="xhtml/18_chapter10.xhtml#page_274"/></pageTarget>
+<pageTarget id="page_275" type="normal" value="275"><navLabel><text>275</text></navLabel><content src="xhtml/18_chapter10.xhtml#page_275"/></pageTarget>
+<pageTarget id="page_276" type="normal" value="276"><navLabel><text>276</text></navLabel><content src="xhtml/18_chapter10.xhtml#page_276"/></pageTarget>
+<pageTarget id="page_277" type="normal" value="277"><navLabel><text>277</text></navLabel><content src="xhtml/18_chapter10.xhtml#page_277"/></pageTarget>
+<pageTarget id="page_278" type="normal" value="278"><navLabel><text>278</text></navLabel><content src="xhtml/18_chapter10.xhtml#page_278"/></pageTarget>
+<pageTarget id="page_279" type="normal" value="279"><navLabel><text>279</text></navLabel><content src="xhtml/18_chapter10.xhtml#page_279"/></pageTarget>
+<pageTarget id="page_280" type="normal" value="280"><navLabel><text>280</text></navLabel><content src="xhtml/18_chapter10.xhtml#page_280"/></pageTarget>
+<pageTarget id="page_281" type="normal" value="281"><navLabel><text>281</text></navLabel><content src="xhtml/18_chapter10.xhtml#page_281"/></pageTarget>
+<pageTarget id="page_282" type="normal" value="282"><navLabel><text>282</text></navLabel><content src="xhtml/18_chapter10.xhtml#page_282"/></pageTarget>
+<pageTarget id="page_283" type="normal" value="283"><navLabel><text>283</text></navLabel><content src="xhtml/18_chapter10.xhtml#page_283"/></pageTarget>
+<pageTarget id="page_284" type="normal" value="284"><navLabel><text>284</text></navLabel><content src="xhtml/18_chapter10.xhtml#page_284"/></pageTarget>
+<pageTarget id="page_285" type="normal" value="285"><navLabel><text>285</text></navLabel><content src="xhtml/18_chapter10.xhtml#page_285"/></pageTarget>
+<pageTarget id="page_286" type="normal" value="286"><navLabel><text>286</text></navLabel><content src="xhtml/18_chapter10.xhtml#page_286"/></pageTarget>
+<pageTarget id="page_287" type="normal" value="287"><navLabel><text>287</text></navLabel><content src="xhtml/19_chapter11.xhtml#page_287"/></pageTarget>
+<pageTarget id="page_288" type="normal" value="288"><navLabel><text>288</text></navLabel><content src="xhtml/19_chapter11.xhtml#page_288"/></pageTarget>
+<pageTarget id="page_289" type="normal" value="289"><navLabel><text>289</text></navLabel><content src="xhtml/19_chapter11.xhtml#page_289"/></pageTarget>
+<pageTarget id="page_290" type="normal" value="290"><navLabel><text>290</text></navLabel><content src="xhtml/19_chapter11.xhtml#page_290"/></pageTarget>
+<pageTarget id="page_291" type="normal" value="291"><navLabel><text>291</text></navLabel><content src="xhtml/19_chapter11.xhtml#page_291"/></pageTarget>
+<pageTarget id="page_292" type="normal" value="292"><navLabel><text>292</text></navLabel><content src="xhtml/19_chapter11.xhtml#page_292"/></pageTarget>
+<pageTarget id="page_293" type="normal" value="293"><navLabel><text>293</text></navLabel><content src="xhtml/19_chapter11.xhtml#page_293"/></pageTarget>
+<pageTarget id="page_294" type="normal" value="294"><navLabel><text>294</text></navLabel><content src="xhtml/19_chapter11.xhtml#page_294"/></pageTarget>
+<pageTarget id="page_295" type="normal" value="295"><navLabel><text>295</text></navLabel><content src="xhtml/19_chapter11.xhtml#page_295"/></pageTarget>
+<pageTarget id="page_296" type="normal" value="296"><navLabel><text>296</text></navLabel><content src="xhtml/19_chapter11.xhtml#page_296"/></pageTarget>
+<pageTarget id="page_297" type="normal" value="297"><navLabel><text>297</text></navLabel><content src="xhtml/19_chapter11.xhtml#page_297"/></pageTarget>
+<pageTarget id="page_298" type="normal" value="298"><navLabel><text>298</text></navLabel><content src="xhtml/19_chapter11.xhtml#page_298"/></pageTarget>
+<pageTarget id="page_299" type="normal" value="299"><navLabel><text>299</text></navLabel><content src="xhtml/19_chapter11.xhtml#page_299"/></pageTarget>
+<pageTarget id="page_300" type="normal" value="300"><navLabel><text>300</text></navLabel><content src="xhtml/19_chapter11.xhtml#page_300"/></pageTarget>
+<pageTarget id="page_301" type="normal" value="301"><navLabel><text>301</text></navLabel><content src="xhtml/19_chapter11.xhtml#page_301"/></pageTarget>
+<pageTarget id="page_302" type="normal" value="302"><navLabel><text>302</text></navLabel><content src="xhtml/19_chapter11.xhtml#page_302"/></pageTarget>
+<pageTarget id="page_303" type="normal" value="303"><navLabel><text>303</text></navLabel><content src="xhtml/19_chapter11.xhtml#page_303"/></pageTarget>
+<pageTarget id="page_304" type="normal" value="304"><navLabel><text>304</text></navLabel><content src="xhtml/19_chapter11.xhtml#page_304"/></pageTarget>
+<pageTarget id="page_305" type="normal" value="305"><navLabel><text>305</text></navLabel><content src="xhtml/19_chapter11.xhtml#page_305"/></pageTarget>
+<pageTarget id="page_306" type="normal" value="306"><navLabel><text>306</text></navLabel><content src="xhtml/19_chapter11.xhtml#page_306"/></pageTarget>
+<pageTarget id="page_307" type="normal" value="307"><navLabel><text>307</text></navLabel><content src="xhtml/20_chapter12.xhtml#page_307"/></pageTarget>
+<pageTarget id="page_308" type="normal" value="308"><navLabel><text>308</text></navLabel><content src="xhtml/20_chapter12.xhtml#page_308"/></pageTarget>
+<pageTarget id="page_309" type="normal" value="309"><navLabel><text>309</text></navLabel><content src="xhtml/20_chapter12.xhtml#page_309"/></pageTarget>
+<pageTarget id="page_310" type="normal" value="310"><navLabel><text>310</text></navLabel><content src="xhtml/20_chapter12.xhtml#page_310"/></pageTarget>
+<pageTarget id="page_311" type="normal" value="311"><navLabel><text>311</text></navLabel><content src="xhtml/20_chapter12.xhtml#page_311"/></pageTarget>
+<pageTarget id="page_312" type="normal" value="312"><navLabel><text>312</text></navLabel><content src="xhtml/20_chapter12.xhtml#page_312"/></pageTarget>
+<pageTarget id="page_313" type="normal" value="313"><navLabel><text>313</text></navLabel><content src="xhtml/20_chapter12.xhtml#page_313"/></pageTarget>
+<pageTarget id="page_314" type="normal" value="314"><navLabel><text>314</text></navLabel><content src="xhtml/20_chapter12.xhtml#page_314"/></pageTarget>
+<pageTarget id="page_315" type="normal" value="315"><navLabel><text>315</text></navLabel><content src="xhtml/20_chapter12.xhtml#page_315"/></pageTarget>
+<pageTarget id="page_316" type="normal" value="316"><navLabel><text>316</text></navLabel><content src="xhtml/20_chapter12.xhtml#page_316"/></pageTarget>
+<pageTarget id="page_317" type="normal" value="317"><navLabel><text>317</text></navLabel><content src="xhtml/20_chapter12.xhtml#page_317"/></pageTarget>
+<pageTarget id="page_318" type="normal" value="318"><navLabel><text>318</text></navLabel><content src="xhtml/20_chapter12.xhtml#page_318"/></pageTarget>
+<pageTarget id="page_319" type="normal" value="319"><navLabel><text>319</text></navLabel><content src="xhtml/20_chapter12.xhtml#page_319"/></pageTarget>
+<pageTarget id="page_320" type="normal" value="320"><navLabel><text>320</text></navLabel><content src="xhtml/20_chapter12.xhtml#page_320"/></pageTarget>
+<pageTarget id="page_321" type="normal" value="321"><navLabel><text>321</text></navLabel><content src="xhtml/20_chapter12.xhtml#page_321"/></pageTarget>
+<pageTarget id="page_322" type="normal" value="322"><navLabel><text>322</text></navLabel><content src="xhtml/20_chapter12.xhtml#page_322"/></pageTarget>
+<pageTarget id="page_323" type="normal" value="323"><navLabel><text>323</text></navLabel><content src="xhtml/21_chapter13.xhtml#page_323"/></pageTarget>
+<pageTarget id="page_324" type="normal" value="324"><navLabel><text>324</text></navLabel><content src="xhtml/21_chapter13.xhtml#page_324"/></pageTarget>
+<pageTarget id="page_325" type="normal" value="325"><navLabel><text>325</text></navLabel><content src="xhtml/21_chapter13.xhtml#page_325"/></pageTarget>
+<pageTarget id="page_326" type="normal" value="326"><navLabel><text>326</text></navLabel><content src="xhtml/21_chapter13.xhtml#page_326"/></pageTarget>
+<pageTarget id="page_327" type="normal" value="327"><navLabel><text>327</text></navLabel><content src="xhtml/21_chapter13.xhtml#page_327"/></pageTarget>
+<pageTarget id="page_328" type="normal" value="328"><navLabel><text>328</text></navLabel><content src="xhtml/21_chapter13.xhtml#page_328"/></pageTarget>
+<pageTarget id="page_329" type="normal" value="329"><navLabel><text>329</text></navLabel><content src="xhtml/21_chapter13.xhtml#page_329"/></pageTarget>
+<pageTarget id="page_330" type="normal" value="330"><navLabel><text>330</text></navLabel><content src="xhtml/21_chapter13.xhtml#page_330"/></pageTarget>
+<pageTarget id="page_331" type="normal" value="331"><navLabel><text>331</text></navLabel><content src="xhtml/21_chapter13.xhtml#page_331"/></pageTarget>
+<pageTarget id="page_332" type="normal" value="332"><navLabel><text>332</text></navLabel><content src="xhtml/21_chapter13.xhtml#page_332"/></pageTarget>
+<pageTarget id="page_333" type="normal" value="333"><navLabel><text>333</text></navLabel><content src="xhtml/21_chapter13.xhtml#page_333"/></pageTarget>
+<pageTarget id="page_334" type="normal" value="334"><navLabel><text>334</text></navLabel><content src="xhtml/21_chapter13.xhtml#page_334"/></pageTarget>
+<pageTarget id="page_335" type="normal" value="335"><navLabel><text>335</text></navLabel><content src="xhtml/21_chapter13.xhtml#page_335"/></pageTarget>
+<pageTarget id="page_336" type="normal" value="336"><navLabel><text>336</text></navLabel><content src="xhtml/21_chapter13.xhtml#page_336"/></pageTarget>
+<pageTarget id="page_337" type="normal" value="337"><navLabel><text>337</text></navLabel><content src="xhtml/21_chapter13.xhtml#page_337"/></pageTarget>
+<pageTarget id="page_338" type="normal" value="338"><navLabel><text>338</text></navLabel><content src="xhtml/21_chapter13.xhtml#page_338"/></pageTarget>
+<pageTarget id="page_339" type="normal" value="339"><navLabel><text>339</text></navLabel><content src="xhtml/21_chapter13.xhtml#page_339"/></pageTarget>
+<pageTarget id="page_340" type="normal" value="340"><navLabel><text>340</text></navLabel><content src="xhtml/21_chapter13.xhtml#page_340"/></pageTarget>
+<pageTarget id="page_341" type="normal" value="341"><navLabel><text>341</text></navLabel><content src="xhtml/21_chapter13.xhtml#page_341"/></pageTarget>
+<pageTarget id="page_342" type="normal" value="342"><navLabel><text>342</text></navLabel><content src="xhtml/21_chapter13.xhtml#page_342"/></pageTarget>
+<pageTarget id="page_343" type="normal" value="343"><navLabel><text>343</text></navLabel><content src="xhtml/21_chapter13.xhtml#page_343"/></pageTarget>
+<pageTarget id="page_344" type="normal" value="344"><navLabel><text>344</text></navLabel><content src="xhtml/21_chapter13.xhtml#page_344"/></pageTarget>
+<pageTarget id="page_345" type="normal" value="345"><navLabel><text>345</text></navLabel><content src="xhtml/21_chapter13.xhtml#page_345"/></pageTarget>
+<pageTarget id="page_346" type="normal" value="346"><navLabel><text>346</text></navLabel><content src="xhtml/21_chapter13.xhtml#page_346"/></pageTarget>
+<pageTarget id="page_347" type="normal" value="347"><navLabel><text>347</text></navLabel><content src="xhtml/21_chapter13.xhtml#page_347"/></pageTarget>
+<pageTarget id="page_348" type="normal" value="348"><navLabel><text>348</text></navLabel><content src="xhtml/21_chapter13.xhtml#page_348"/></pageTarget>
+<pageTarget id="page_349" type="normal" value="349"><navLabel><text>349</text></navLabel><content src="xhtml/21_chapter13.xhtml#page_349"/></pageTarget>
+<pageTarget id="page_350" type="normal" value="350"><navLabel><text>350</text></navLabel><content src="xhtml/21_chapter13.xhtml#page_350"/></pageTarget>
+<pageTarget id="page_351" type="normal" value="351"><navLabel><text>351</text></navLabel><content src="xhtml/22_glossary.xhtml#page_351"/></pageTarget>
+<pageTarget id="page_352" type="normal" value="352"><navLabel><text>352</text></navLabel><content src="xhtml/22_glossary.xhtml#page_352"/></pageTarget>
+<pageTarget id="page_353" type="normal" value="353"><navLabel><text>353</text></navLabel><content src="xhtml/22_glossary.xhtml#page_353"/></pageTarget>
+<pageTarget id="page_354" type="normal" value="354"><navLabel><text>354</text></navLabel><content src="xhtml/22_glossary.xhtml#page_354"/></pageTarget>
+<pageTarget id="page_355" type="normal" value="355"><navLabel><text>355</text></navLabel><content src="xhtml/22_glossary.xhtml#page_355"/></pageTarget>
+<pageTarget id="page_356" type="normal" value="356"><navLabel><text>356</text></navLabel><content src="xhtml/22_glossary.xhtml#page_356"/></pageTarget>
+<pageTarget id="page_357" type="normal" value="357"><navLabel><text>357</text></navLabel><content src="xhtml/22_glossary.xhtml#page_357"/></pageTarget>
+<pageTarget id="page_358" type="normal" value="358"><navLabel><text>358</text></navLabel><content src="xhtml/22_glossary.xhtml#page_358"/></pageTarget>
+<pageTarget id="page_359" type="normal" value="359"><navLabel><text>359</text></navLabel><content src="xhtml/22_glossary.xhtml#page_359"/></pageTarget>
+<pageTarget id="page_360" type="normal" value="360"><navLabel><text>360</text></navLabel><content src="xhtml/22_glossary.xhtml#page_360"/></pageTarget>
+<pageTarget id="page_361" type="normal" value="361"><navLabel><text>361</text></navLabel><content src="xhtml/22_glossary.xhtml#page_361"/></pageTarget>
+<pageTarget id="page_362" type="normal" value="362"><navLabel><text>362</text></navLabel><content src="xhtml/22_glossary.xhtml#page_362"/></pageTarget>
+<pageTarget id="page_363" type="normal" value="363"><navLabel><text>363</text></navLabel><content src="xhtml/22_glossary.xhtml#page_363"/></pageTarget>
+<pageTarget id="page_364" type="normal" value="364"><navLabel><text>364</text></navLabel><content src="xhtml/22_glossary.xhtml#page_364"/></pageTarget>
+<pageTarget id="page_365" type="normal" value="365"><navLabel><text>365</text></navLabel><content src="xhtml/22_glossary.xhtml#page_365"/></pageTarget>
+<pageTarget id="page_366" type="normal" value="366"><navLabel><text>366</text></navLabel><content src="xhtml/22_glossary.xhtml#page_366"/></pageTarget>
+<pageTarget id="page_367" type="normal" value="367"><navLabel><text>367</text></navLabel><content src="xhtml/23_Index.xhtml#page_367"/></pageTarget>
+<pageTarget id="page_368" type="normal" value="368"><navLabel><text>368</text></navLabel><content src="xhtml/23_Index.xhtml#page_368"/></pageTarget>
+<pageTarget id="page_369" type="normal" value="369"><navLabel><text>369</text></navLabel><content src="xhtml/23_Index.xhtml#page_369"/></pageTarget>
+<pageTarget id="page_370" type="normal" value="370"><navLabel><text>370</text></navLabel><content src="xhtml/23_Index.xhtml#page_370"/></pageTarget>
+<pageTarget id="page_371" type="normal" value="371"><navLabel><text>371</text></navLabel><content src="xhtml/23_Index.xhtml#page_371"/></pageTarget>
+<pageTarget id="page_372" type="normal" value="372"><navLabel><text>372</text></navLabel><content src="xhtml/23_Index.xhtml#page_372"/></pageTarget>
+<pageTarget id="page_373" type="normal" value="373"><navLabel><text>373</text></navLabel><content src="xhtml/23_Index.xhtml#page_373"/></pageTarget>
+<pageTarget id="page_374" type="normal" value="374"><navLabel><text>374</text></navLabel><content src="xhtml/23_Index.xhtml#page_374"/></pageTarget>
+<pageTarget id="page_375" type="normal" value="375"><navLabel><text>375</text></navLabel><content src="xhtml/23_Index.xhtml#page_375"/></pageTarget>
+<pageTarget id="page_376" type="normal" value="376"><navLabel><text>376</text></navLabel><content src="xhtml/23_Index.xhtml#page_376"/></pageTarget>
+<pageTarget id="page_377" type="normal" value="377"><navLabel><text>377</text></navLabel><content src="xhtml/23_Index.xhtml#page_377"/></pageTarget>
+<pageTarget id="page_378" type="normal" value="378"><navLabel><text>378</text></navLabel><content src="xhtml/23_Index.xhtml#page_378"/></pageTarget>
+<pageTarget id="page_379" type="normal" value="379"><navLabel><text>379</text></navLabel><content src="xhtml/23_Index.xhtml#page_379"/></pageTarget>
+<pageTarget id="page_380" type="normal" value="380"><navLabel><text>380</text></navLabel><content src="xhtml/23_Index.xhtml#page_380"/></pageTarget>
+<pageTarget id="page_381" type="normal" value="381"><navLabel><text>381</text></navLabel><content src="xhtml/23_Index.xhtml#page_381"/></pageTarget>
+<pageTarget id="page_382" type="normal" value="382"><navLabel><text>382</text></navLabel><content src="xhtml/23_Index.xhtml#page_382"/></pageTarget>
+<pageTarget id="page_383" type="normal" value="383"><navLabel><text>383</text></navLabel><content src="xhtml/23_Index.xhtml#page_383"/></pageTarget>
+<pageTarget id="page_384" type="normal" value="384"><navLabel><text>384</text></navLabel><content src="xhtml/23_Index.xhtml#page_384"/></pageTarget>
+<pageTarget id="page_385" type="normal" value="385"><navLabel><text>385</text></navLabel><content src="xhtml/23_Index.xhtml#page_385"/></pageTarget>
+<pageTarget id="page_386" type="normal" value="386"><navLabel><text>386</text></navLabel><content src="xhtml/23_Index.xhtml#page_386"/></pageTarget>
+<pageTarget id="page_387" type="normal" value="387"><navLabel><text>387</text></navLabel><content src="xhtml/23_Index.xhtml#page_387"/></pageTarget>
+<pageTarget id="page_388" type="normal" value="388"><navLabel><text>388</text></navLabel><content src="xhtml/23_Index.xhtml#page_388"/></pageTarget>
+<pageTarget id="page_389" type="normal" value="389"><navLabel><text>389</text></navLabel><content src="xhtml/23_Index.xhtml#page_389"/></pageTarget>
+<pageTarget id="page_390" type="normal" value="390"><navLabel><text>390</text></navLabel><content src="xhtml/23_Index.xhtml#page_390"/></pageTarget>
+<pageTarget id="page_391" type="normal" value="391"><navLabel><text>391</text></navLabel><content src="xhtml/23_Index.xhtml#page_391"/></pageTarget>
+<pageTarget id="page_392" type="normal" value="392"><navLabel><text>392</text></navLabel><content src="xhtml/23_Index.xhtml#page_392"/></pageTarget>
+<pageTarget id="page_393" type="normal" value="393"><navLabel><text>393</text></navLabel><content src="xhtml/23_Index.xhtml#page_393"/></pageTarget>
+<pageTarget id="page_394" type="normal" value="394"><navLabel><text>394</text></navLabel><content src="xhtml/23_Index.xhtml#page_394"/></pageTarget>
+<pageTarget id="page_395" type="normal" value="395"><navLabel><text>395</text></navLabel><content src="xhtml/24_about_author.xhtml#page_395"/></pageTarget>
+<pageTarget id="page_396" type="normal" value="396"><navLabel><text>396</text></navLabel><content src="xhtml/24_about_author.xhtml#page_396"/></pageTarget>
+</pageList>
+</ncx>
